@@ -30,4 +30,4 @@ class ChapterVectorStore:
 
     def search(self, query_vector: list[float], top_k: int = 3) -> list[tuple[dict, float]]:
         hits = self.store.query(query_vector, top_k=top_k)
-        return [(h['metadata'], h['similarit']) for h in hits]
+        return [(h['metadata'], h['similarity']) for h in hits]
