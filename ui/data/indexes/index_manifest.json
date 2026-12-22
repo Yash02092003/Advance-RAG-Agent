@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0",
+  "vector_backend": "chromadb",
+  "chroma_dir": "data/indexes/chroma",
+  "document_id": "doc_bc35494176422e54",
+  "document_version": "v_96a2cca54299",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "chunk_count": 15,
+  "chapter_count": 1
+}

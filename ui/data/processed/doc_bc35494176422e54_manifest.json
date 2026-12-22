@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "status": "ingested",
+  "document_id": "doc_bc35494176422e54",
+  "document_version": "v_96a2cca54299",
+  "source_file": "/Users/yashtyagi/Desktop/Advance-RAG/ui/data/raw/11.CompetititiveNotesMatrixExponentiationMaths.pdf",
+  "page_count": 43,
+  "chapter_count": 1,
+  "chunk_count": 15,
+  "pages_file": "data/processed/pages/doc_bc35494176422e54_v_96a2cca54299.jsonl",
+  "chapters_file": "data/processed/chapters/doc_bc35494176422e54_v_96a2cca54299.jsonl",
+  "chunks_file": "data/processed/chunks/doc_bc35494176422e54_v_96a2cca54299.jsonl"
+}

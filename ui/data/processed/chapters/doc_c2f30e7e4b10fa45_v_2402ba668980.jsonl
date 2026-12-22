@@ -1,0 +1,24 @@
+{"schema_version": "1.0", "chapter_id": "ch_5cf55085244c6854", "chapter_index": 0, "title": "Front cover", "page_start": 1, "page_end": 7, "confidence": 0.95}
+{"schema_version": "1.0", "chapter_id": "ch_dd5d7e78a3f1b476", "chapter_index": 1, "title": "brief contents", "page_start": 8, "page_end": 9, "confidence": 0.95}
+{"schema_version": "1.0", "chapter_id": "ch_1a32e556b1d6a34d", "chapter_index": 2, "title": "contents", "page_start": 10, "page_end": 15, "confidence": 0.95}
+{"schema_version": "1.0", "chapter_id": "ch_4aa741ec0a61254f", "chapter_index": 3, "title": "preface", "page_start": 16, "page_end": 17, "confidence": 0.95}
+{"schema_version": "1.0", "chapter_id": "ch_3cb17b7fda6dd706", "chapter_index": 4, "title": "acknowledgments", "page_start": 18, "page_end": 19, "confidence": 0.95}
+{"schema_version": "1.0", "chapter_id": "ch_361c08be86ab2c4b", "chapter_index": 5, "title": "about this book", "page_start": 20, "page_end": 22, "confidence": 0.95}
+{"schema_version": "1.0", "chapter_id": "ch_7aee8ab2202f1213", "chapter_index": 6, "title": "about the cover illustration", "page_start": 23, "page_end": 23, "confidence": 0.95}
+{"schema_version": "1.0", "chapter_id": "ch_f9e50f68784c6642", "chapter_index": 7, "title": "Hello, world of concurrency in C++!", "page_start": 24, "page_end": 37, "confidence": 0.95}
+{"schema_version": "1.0", "chapter_id": "ch_0e19fbba21132be0", "chapter_index": 8, "title": "Managing threads", "page_start": 38, "page_end": 55, "confidence": 0.95}
+{"schema_version": "1.0", "chapter_id": "ch_f3d2028b141764b3", "chapter_index": 9, "title": "Sharing data between threads", "page_start": 56, "page_end": 89, "confidence": 0.95}
+{"schema_version": "1.0", "chapter_id": "ch_bcc1e73e5a4768ca", "chapter_index": 10, "title": "Synchronizing concurrent operations", "page_start": 90, "page_end": 125, "confidence": 0.95}
+{"schema_version": "1.0", "chapter_id": "ch_2a6183ecd7fd9374", "chapter_index": 11, "title": "The C++ memory model and operations on atomic types", "page_start": 126, "page_end": 170, "confidence": 0.95}
+{"schema_version": "1.0", "chapter_id": "ch_0c40c1f04222edc4", "chapter_index": 12, "title": "Designing lock-based concurrent data structures", "page_start": 171, "page_end": 202, "confidence": 0.95}
+{"schema_version": "1.0", "chapter_id": "ch_f8c9d3b6feff3dd0", "chapter_index": 13, "title": "Designing lock-free concurrent data structures", "page_start": 203, "page_end": 246, "confidence": 0.95}
+{"schema_version": "1.0", "chapter_id": "ch_390fc0d565ae4bd8", "chapter_index": 14, "title": "Designing concurrent code", "page_start": 247, "page_end": 295, "confidence": 0.95}
+{"schema_version": "1.0", "chapter_id": "ch_bc4790d092de20f0", "chapter_index": 15, "title": "Advanced thread management", "page_start": 296, "page_end": 322, "confidence": 0.95}
+{"schema_version": "1.0", "chapter_id": "ch_87fd847070be8faf", "chapter_index": 16, "title": "Testing and debugging multithreaded applications", "page_start": 323, "page_end": 337, "confidence": 0.95}
+{"schema_version": "1.0", "chapter_id": "ch_dfbd8cdbfdf1d698", "chapter_index": 17, "title": "Brief reference for some C++11 language features", "page_start": 338, "page_end": 362, "confidence": 0.95}
+{"schema_version": "1.0", "chapter_id": "ch_1bd90ea473f9f367", "chapter_index": 18, "title": "Brief comparison of concurrency libraries", "page_start": 363, "page_end": 364, "confidence": 0.95}
+{"schema_version": "1.0", "chapter_id": "ch_013e40b0f3dad74b", "chapter_index": 19, "title": "A message-passing framework and complete ATM example", "page_start": 365, "page_end": 382, "confidence": 0.95}
+{"schema_version": "1.0", "chapter_id": "ch_c3e107bab63b0c08", "chapter_index": 20, "title": "C++ Thread Library reference", "page_start": 383, "page_end": 509, "confidence": 0.95}
+{"schema_version": "1.0", "chapter_id": "ch_593ef63df96e18db", "chapter_index": 21, "title": "resources", "page_start": 510, "page_end": 511, "confidence": 0.95}
+{"schema_version": "1.0", "chapter_id": "ch_c986178cefa67aac", "chapter_index": 22, "title": "index", "page_start": 512, "page_end": 529, "confidence": 0.95}
+{"schema_version": "1.0", "chapter_id": "ch_382cea29f7034015", "chapter_index": 23, "title": "Back cover", "page_start": 530, "page_end": 530, "confidence": 0.95}

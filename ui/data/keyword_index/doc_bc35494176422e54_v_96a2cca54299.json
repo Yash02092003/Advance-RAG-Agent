@@ -1,0 +1,4315 @@
+{
+  "schema_version": "1.0",
+  "total_docs": 15,
+  "avg_doc_length": 372.6666666666667,
+  "doc_lengths": {
+    "chk_66598321f51539d7": 246,
+    "chk_7a9545a6dead37a6": 357,
+    "chk_36f4542895bf90e4": 352,
+    "chk_0e34e46917a007cb": 439,
+    "chk_709bc80d789a6f13": 471,
+    "chk_37936f79c5bd1444": 367,
+    "chk_df29ce18bd77c1b6": 282,
+    "chk_0462d8b96cdc0197": 334,
+    "chk_c4df90d02157ee7d": 409,
+    "chk_8f6c0bfc6bf79078": 329,
+    "chk_dced6c0bdd200e61": 344,
+    "chk_30bb9e8a219b5ac8": 429,
+    "chk_e869f99b1b49ea03": 480,
+    "chk_ff0a35d12a187084": 326,
+    "chk_9bed3be34ceb208a": 425
+  },
+  "doc_freq": {
+    "mathematics": 1,
+    "birthday": 1,
+    "paradox": 1,
+    "if": 13,
+    "there": 9,
+    "are": 10,
+    "two": 9,
+    "people": 4,
+    "in": 14,
+    "a": 14,
+    "room": 2,
+    "probability": 5,
+    "that": 13,
+    "will": 12,
+    "have": 9,
+    "same": 5,
+    "1": 15,
+    "365": 1,
+    "0": 14,
+    "00274": 1,
+    "274": 1,
+    "different": 2,
+    "birthdays": 1,
+    "9973": 1,
+    "99": 3,
+    "73": 1,
+    "what": 3,
+    "is": 15,
+    "the": 15,
+    "minimum": 3,
+    "number": 10,
+    "of": 15,
+    "should": 1,
+    "be": 12,
+    "present": 3,
+    "so": 8,
+    "s": 8,
+    "50": 1,
+    "chance": 2,
+    "having": 3,
+    "just": 1,
+    "50-50": 1,
+    "9": 4,
+    "matching": 2,
+    "include": 10,
+    "iostream": 7,
+    "using": 10,
+    "namespace": 8,
+    "std": 8,
+    "here": 1,
+    "prob": 2,
+    "defines": 1,
+    "define": 6,
+    "days": 1,
+    "int": 12,
+    "minpeople": 2,
+    "res": 8,
+    "x": 10,
+    "pairs": 2,
+    "di": 1,
+    "fferent": 1,
+    "cnt": 6,
+    "count": 4,
+    "such": 8,
+    "all": 11,
+    "them": 2,
+    "with": 13,
+    "probabbility": 1,
+    "5": 8,
+    "double": 2,
+    "while": 9,
+    "showing": 1,
+    "pair": 3,
+    "cout": 3,
+    "endl": 3,
+    "we": 12,
+    "1-res": 2,
+    "total": 5,
+    "then": 10,
+    "n": 15,
+    "n-1": 7,
+    "2": 11,
+    "c": 9,
+    "nt": 2,
+    "where": 6,
+    "for": 14,
+    "i": 14,
+    "i-1": 5,
+    "return": 12,
+    "main": 10,
+    "ques": 10,
+    "no": 5,
+    "100": 2,
+    "solving": 1,
+    "linear": 3,
+    "recurrence": 3,
+    "problem": 6,
+    "generally": 1,
+    "asking": 1,
+    "you": 5,
+    "n-th": 2,
+    "term": 2,
+    "it": 7,
+    "possible": 6,
+    "to": 11,
+    "solve": 2,
+    "dynamic": 1,
+    "programming": 1,
+    "small": 1,
+    "arises": 1,
+    "when": 2,
+    "isvery": 1,
+    "large": 1,
+    "definition": 1,
+    "first": 6,
+    "let": 6,
+    "start": 2,
+    "relation": 2,
+    "function": 5,
+    "or": 5,
+    "sequence": 4,
+    "each": 7,
+    "combination": 1,
+    "previous": 3,
+    "terms": 2,
+    "can": 8,
+    "described": 1,
+    "as": 4,
+    "famous": 1,
+    "example": 6,
+    "fibonacci": 2,
+    "f": 5,
+    "i-": 1,
+    "i-2": 4,
+    "means": 2,
+    "only": 3,
+    "multiplied": 1,
+    "by": 9,
+    "constant": 2,
+    "possibly": 1,
+    "zero": 1,
+    "and": 12,
+    "nothing": 1,
+    "else": 5,
+    "this": 9,
+    "not": 7,
+    "given": 8,
+    "defined": 1,
+    "compute": 3,
+    "may": 3,
+    "very": 1,
+    "how": 4,
+    "break": 2,
+    "four": 3,
+    "steps": 1,
+    "used": 2,
+    "an": 3,
+    "step": 4,
+    "determine": 4,
+    "k": 8,
+    "on": 3,
+    "which": 6,
+    "depends": 1,
+    "more": 4,
+    "precisely": 1,
+    "integer": 1,
+    "doesn": 1,
+    "t": 10,
+    "depend": 1,
+    "i-m": 1,
+    "m": 8,
+    "because": 3,
+    "therefore": 3,
+    "way": 1,
+    "careful": 1,
+    "missing": 2,
+    "though": 1,
+    "2f": 3,
+    "i-4": 1,
+    "has": 9,
+    "4": 6,
+    "rewritten": 1,
+    "explicitly": 1,
+    "0f": 1,
+    "i-3": 2,
+    "1f": 2,
+    "vector": 7,
+    "f1": 5,
+    "initial": 3,
+    "values": 7,
+    "must": 3,
+    "otherwise": 2,
+    "whole": 2,
+    "undefined": 1,
+    "well-known": 1,
+    "note": 5,
+    "indexing": 1,
+    "from": 3,
+    "column": 1,
+    "fi": 1,
+    "matrix": 4,
+    "whose": 2,
+    "row": 4,
+    "second": 2,
+    "until": 1,
+    "k-th": 2,
+    "k-1": 1,
+    "through": 2,
+    "3": 8,
+    "transformation": 2,
+    "construct": 2,
+    "called": 2,
+    "suppose": 1,
+    "c1f": 1,
+    "c2f": 1,
+    "c3f": 1,
+    "ckf": 1,
+    "i-k": 1,
+    "putting": 2,
+    "k-2": 1,
+    "hence": 3,
+    "c1": 1,
+    "c2": 1,
+    "fn": 1,
+    "obtain": 2,
+    "any": 7,
+    "repeatedly": 1,
+    "multiplying": 1,
+    "f2": 1,
+    "f3": 1,
+    "general": 2,
+    "original": 2,
+    "now": 6,
+    "almost": 1,
+    "solved": 1,
+    "above": 1,
+    "exactly": 2,
+    "case": 5,
+    "our": 4,
+    "use": 6,
+    "exponentiation": 4,
+    "squaring": 1,
+    "method": 2,
+    "works": 1,
+    "o": 3,
+    "log": 2,
+    "time": 3,
+    "p": 9,
+    "p-1": 3,
+    "odd": 1,
+    "matrices": 1,
+    "takes": 2,
+    "standard": 1,
+    "overall": 1,
+    "complexity": 1,
+    "variation": 1,
+    "e": 10,
+    "form": 3,
+    "variant": 2,
+    "enhanced": 2,
+    "remember": 2,
+    "value": 6,
+    "d": 11,
+    "size": 4,
+    "want": 2,
+    "become": 2,
+    "3f": 2,
+    "equation": 3,
+    "recursive": 2,
+    "http": 3,
+    "www": 3,
+    "spoj": 3,
+    "com": 3,
+    "problems": 3,
+    "seq": 1,
+    "typedef": 3,
+    "long": 5,
+    "ll": 5,
+    "mod": 5,
+    "1000000000": 1,
+    "b": 7,
+    "multiplication": 2,
+    "mul": 2,
+    "vec": 1,
+    "tor": 1,
+    "j": 5,
+    "od": 3,
+    "finding": 3,
+    "pow": 3,
+    "fib": 3,
+    "base": 2,
+    "less": 3,
+    "than": 5,
+    "answer": 6,
+    "lies": 2,
+    "already": 6,
+    "created": 2,
+    "create": 1,
+    "put": 3,
+    "positions": 4,
+    "continue": 5,
+    "last": 2,
+    "coefficient": 2,
+    "find": 7,
+    "scanf": 8,
+    "lld": 5,
+    "t--": 7,
+    "push_back": 6,
+    "printf": 8,
+    "clear": 6,
+    "version": 1,
+    "ii": 1,
+    "slightly": 1,
+    "harder": 1,
+    "instead": 2,
+    "determining": 1,
+    "am": 1,
+    "series": 1,
+    "si": 1,
+    "a1": 3,
+    "a2": 3,
+    "a3": 2,
+    "ai": 2,
+    "s0": 1,
+    "reduces": 1,
+    "sn": 1,
+    "sm-1": 1,
+    "itself": 1,
+    "si-1": 1,
+    "final": 3,
+    "would": 2,
+    "look": 1,
+    "like": 1,
+    "m-1": 2,
+    "code": 5,
+    "at": 5,
+    "k-": 1,
+    "tot": 1,
+    "handle": 1,
+    "negative": 1,
+    "becomes": 2,
+    "pigeonhole": 4,
+    "principle": 6,
+    "fairly": 1,
+    "simple": 1,
+    "idea": 1,
+    "grasp": 1,
+    "say": 3,
+    "7": 2,
+    "pigeons": 1,
+    "6": 3,
+    "pigeonholes": 1,
+    "decide": 1,
+    "one": 4,
+    "into": 2,
+    "pigeon": 1,
+    "left": 1,
+    "pp": 1,
+    "point": 2,
+    "least": 2,
+    "atleast": 3,
+    "ex": 3,
+    "hair": 1,
+    "counting": 1,
+    "amount": 1,
+    "expressed": 1,
+    "strands": 1,
+    "average": 2,
+    "human": 1,
+    "head": 2,
+    "about": 1,
+    "150": 1,
+    "000": 1,
+    "safe": 1,
+    "assume": 1,
+    "since": 2,
+    "population": 1,
+    "delhi": 1,
+    "divisible": 3,
+    "subset": 1,
+    "non-empty": 1,
+    "multiset": 1,
+    "sum": 3,
+    "elements": 5,
+    "hint": 2,
+    "b-a": 1,
+    "denote": 1,
+    "ak": 1,
+    "bk": 1,
+    "b0": 2,
+    "b1": 2,
+    "b2": 1,
+    "bn": 1,
+    "a4": 1,
+    "al": 1,
+    "ar": 1,
+    "br": 1,
+    "bl-1": 1,
+    "equal": 2,
+    "residues": 1,
+    "modulo": 2,
+    "among": 1,
+    "take": 3,
+    "l-1": 1,
+    "r": 5,
+    "required": 3,
+    "subsegment": 1,
+    "found": 1,
+    "bi": 1,
+    "according": 1,
+    "always": 4,
+    "exist": 1,
+    "bits": 2,
+    "stdc": 1,
+    "h": 4,
+    "1e6": 1,
+    "10": 5,
+    "pos": 2,
+    "v": 4,
+    "pre": 2,
+    "l": 4,
+    "denotes": 1,
+    "prefix": 1,
+    "position": 2,
+    "index": 2,
+    "segment": 2,
+    "segement": 1,
+    "encountered": 1,
+    "ime": 1,
+    "been": 3,
+    "encoun": 1,
+    "tered": 1,
+    "its": 4,
+    "current": 2,
+    "give": 1,
+    "r-l": 2,
+    "print": 2,
+    "between": 2,
+    "gray-similar": 2,
+    "64": 1,
+    "bit": 1,
+    "integers": 3,
+    "succesive": 1,
+    "numbers": 5,
+    "differ": 1,
+    "out": 1,
+    "their": 2,
+    "xor": 1,
+    "get": 4,
+    "set": 5,
+    "others": 2,
+    "130": 1,
+    "65": 1,
+    "x1": 3,
+    "x2": 3,
+    "x3": 2,
+    "x4": 2,
+    "x5": 1,
+    "x6": 1,
+    "x129": 1,
+    "x130": 1,
+    "but": 4,
+    "exists": 3,
+    "xi": 3,
+    "xj": 1,
+    "these": 2,
+    "thus": 3,
+    "iterate": 2,
+    "do": 2,
+    "binary": 1,
+    "search": 1,
+    "4th": 1,
+    "stdio": 2,
+    "unsigned": 1,
+    "llu": 1,
+    "yes": 1,
+    "holi": 1,
+    "weighted": 1,
+    "tree": 1,
+    "consider": 2,
+    "nodes": 1,
+    "rearrange": 1,
+    "everyone": 1,
+    "new": 2,
+    "node": 1,
+    "contains": 2,
+    "person": 2,
+    "under": 1,
+    "constraint": 1,
+    "distance": 1,
+    "travelled": 1,
+    "maximized": 1,
+    "cities": 1,
+    "highways": 1,
+    "connecting": 1,
+    "order": 2,
+    "maximize": 1,
+    "cost": 1,
+    "edges": 1,
+    "travel": 1,
+    "around": 1,
+    "need": 3,
+    "every": 3,
+    "edge": 2,
+    "once": 2,
+    "know": 1,
+    "many": 2,
+    "calculate": 2,
+    "apply": 1,
+    "ei": 1,
+    "partition": 1,
+    "subtrees": 1,
+    "side": 1,
+    "other": 3,
+    "also": 2,
+    "min": 2,
+    "n-n": 1,
+    "crossing": 1,
+    "cross": 1,
+    "pigeon-hole": 1,
+    "available": 1,
+    "allowed": 1,
+    "statement": 2,
+    "times": 1,
+    "result": 1,
+    "ni": 1,
+    "n-ni": 1,
+    "wieght": 1,
+    "string": 1,
+    "const": 1,
+    "nn": 1,
+    "1e5": 1,
+    "adj": 2,
+    "w": 2,
+    "rechable": 1,
+    "i-th": 2,
+    "initially": 1,
+    "100000": 1,
+    "specifies": 1,
+    "whether": 1,
+    "visited": 1,
+    "fs": 1,
+    "bool": 2,
+    "vis": 2,
+    "dfs": 2,
+    "void": 1,
+    "mark": 1,
+    "adjacent": 1,
+    "u": 3,
+    "visit": 1,
+    "again": 1,
+    "neen": 1,
+    "adding": 1,
+    "calculates": 1,
+    "sol": 4,
+    "hifted": 1,
+    "ith": 1,
+    "v--u": 1,
+    "weight": 1,
+    "2ll": 1,
+    "ol": 1,
+    "y": 3,
+    "memset": 1,
+    "sizeof": 1,
+    "inclusion-exclusion": 2,
+    "group": 1,
+    "objects": 1,
+    "associated": 1,
+    "quantity": 1,
+    "denoted": 1,
+    "cardinality": 1,
+    "disjoint": 1,
+    "simplest": 1,
+    "inclusionexclusion": 1,
+    "sets": 1,
+    "formula": 1,
+    "prime": 4,
+    "looking": 2,
+    "1000": 4,
+    "they": 1,
+    "composite": 2,
+    "ex-": 1,
+    "49": 1,
+    "77": 1,
+    "91": 1,
+    "168": 2,
+    "primes": 2,
+    "upto": 3,
+    "positive": 1,
+    "floor": 2,
+    "999": 2,
+    "449": 1,
+    "333": 2,
+    "199": 2,
+    "166": 2,
+    "15": 1,
+    "66": 1,
+    "30": 1,
+    "33": 1,
+    "499": 1,
+    "733": 1,
+    "divisor": 1,
+    "includes": 1,
+    "266": 1,
+    "does": 2,
+    "excluded": 1,
+    "165": 1,
+    "neither": 1,
+    "nor": 1,
+    "sereja": 1,
+    "lcm": 1,
+    "arrays": 1,
+    "answers": 1,
+    "q": 3,
+    "array": 2,
+    "multiple": 2,
+    "negation": 1,
+    "ans": 3,
+    "maximum": 1,
+    "distinct": 3,
+    "factors": 2,
+    "11": 1,
+    "none": 1,
+    "element": 1,
+    "factor": 1,
+    "some": 2,
+    "either": 1,
+    "applying": 1,
+    "power": 1,
+    "m-": 2,
+    "powmod": 2,
+    "algorithm": 1,
+    "1000000007ll": 1,
+    "1010": 1,
+    "fast": 1,
+    "returns": 1,
+    "sieve": 1,
+    "true": 1,
+    "indicates": 1,
+    "building": 1,
+    "rime": 1,
+    "increasing": 1,
+    "stores": 1,
+    "00": 1,
+    "j-th": 1,
+    "factorisation": 1,
+    "18": 2,
+    "num": 2,
+    "en": 1,
+    "dl": 1,
+    "owmod": 1,
+    "powm": 1,
+    "m-m": 1,
+    "p-m": 1,
+    "q-m": 1,
+    "s-m": 1,
+    "r-m": 1,
+    "mathematical": 2,
+    "expectation": 2,
+    "mathematically": 1,
+    "discrete": 1,
+    "variable": 3,
+    "expected": 3,
+    "xip": 1,
+    "summation": 1,
+    "runs": 1,
+    "over": 1,
+    "dice-throw": 2,
+    "experiment": 2,
+    "outcomes": 2,
+    "outcome": 2,
+    "21": 1,
+    "continuous": 1,
+    "density": 1,
+    "xp": 1,
+    "dx": 1,
+    "sort": 1,
+    "your": 1,
+    "random": 2,
+    "most": 1,
+    "probable": 1,
+    "rather": 1,
+    "even": 1,
+    "viz": 1,
+    "max": 1,
+    "rule": 1,
+    "linearity": 1,
+    "says": 1,
+    "ax1": 1,
+    "bx2": 1,
+    "ae": 1,
+    "coin": 1,
+    "flips": 1,
+    "getting": 2,
+    "consecutive": 1,
+    "heads": 1,
+    "candidates": 2,
+    "appearing": 1,
+    "interview": 2,
+    "after": 2,
+    "candidate": 2,
+    "selected": 2,
+    "16": 1,
+    "make": 2,
+    "sure": 2,
+    "select": 2,
+    "somebody": 2,
+    "queen": 1,
+    "honey": 1,
+    "bee": 1,
+    "nest": 1,
+    "produces": 1,
+    "offsprings": 1,
+    "one-after-other": 1,
+    "till": 1,
+    "she": 1,
+    "male": 1,
+    "offspring": 1,
+    "produing": 1,
+    "produced": 1,
+    "produce": 1,
+    "observe": 1,
+    "events": 1,
+    "event": 1,
+    "desirable": 1,
+    "undesirable": 1,
+    "trials": 2,
+    "done": 1,
+    "generalizing": 1,
+    "dice": 2,
+    "throws": 2,
+    "necessary": 1,
+    "favorite": 1,
+    "sided": 1,
+    "rolled": 1,
+    "submit": 1,
+    "favdice": 1,
+    "id": 1,
+    "18369020": 1,
+    "coupon": 1,
+    "collector": 1,
+    "certain": 1,
+    "brand": 1,
+    "cereal": 1,
+    "distributes": 1,
+    "box": 1,
+    "chosen": 1,
+    "randomly": 1,
+    "coupons": 1,
+    "wishes": 1,
+    "collect": 1,
+    "boxes": 1,
+    "buy": 1,
+    "collects": 1,
+    "1th": 1,
+    "collected": 1,
+    "mean": 1,
+    "assign": 1,
+    "1distinct": 1,
+    "clearly": 1,
+    "starts": 1,
+    "off": 1,
+    "1-th": 1,
+    "could": 1,
+    "trial": 1,
+    "buying": 1,
+    "another": 1,
+    "success": 1,
+    "uncollected": 1,
+    "failure": 1,
+    "view": 1,
+    "see": 1,
+    "n-": 1,
+    "bernaulli": 1,
+    "sucess": 1,
+    "1-p": 1,
+    "xn": 1,
+    "9lf": 1
+  },
+  "postings": {
+    "mathematics": {
+      "chk_66598321f51539d7": 1
+    },
+    "birthday": {
+      "chk_66598321f51539d7": 5
+    },
+    "paradox": {
+      "chk_66598321f51539d7": 1
+    },
+    "if": {
+      "chk_66598321f51539d7": 3,
+      "chk_7a9545a6dead37a6": 4,
+      "chk_36f4542895bf90e4": 2,
+      "chk_0e34e46917a007cb": 8,
+      "chk_709bc80d789a6f13": 9,
+      "chk_37936f79c5bd1444": 4,
+      "chk_df29ce18bd77c1b6": 4,
+      "chk_0462d8b96cdc0197": 5,
+      "chk_c4df90d02157ee7d": 6,
+      "chk_8f6c0bfc6bf79078": 3,
+      "chk_30bb9e8a219b5ac8": 7,
+      "chk_e869f99b1b49ea03": 1,
+      "chk_ff0a35d12a187084": 1
+    },
+    "there": {
+      "chk_66598321f51539d7": 4,
+      "chk_37936f79c5bd1444": 1,
+      "chk_df29ce18bd77c1b6": 2,
+      "chk_0462d8b96cdc0197": 1,
+      "chk_c4df90d02157ee7d": 2,
+      "chk_8f6c0bfc6bf79078": 3,
+      "chk_dced6c0bdd200e61": 2,
+      "chk_ff0a35d12a187084": 2,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "are": {
+      "chk_66598321f51539d7": 1,
+      "chk_7a9545a6dead37a6": 2,
+      "chk_36f4542895bf90e4": 2,
+      "chk_df29ce18bd77c1b6": 2,
+      "chk_c4df90d02157ee7d": 2,
+      "chk_8f6c0bfc6bf79078": 6,
+      "chk_dced6c0bdd200e61": 3,
+      "chk_30bb9e8a219b5ac8": 2,
+      "chk_ff0a35d12a187084": 5,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "two": {
+      "chk_66598321f51539d7": 8,
+      "chk_36f4542895bf90e4": 1,
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1,
+      "chk_37936f79c5bd1444": 2,
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 3,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_ff0a35d12a187084": 2
+    },
+    "people": {
+      "chk_66598321f51539d7": 8,
+      "chk_7a9545a6dead37a6": 2,
+      "chk_37936f79c5bd1444": 1,
+      "chk_c4df90d02157ee7d": 5
+    },
+    "in": {
+      "chk_66598321f51539d7": 5,
+      "chk_7a9545a6dead37a6": 4,
+      "chk_36f4542895bf90e4": 6,
+      "chk_0e34e46917a007cb": 3,
+      "chk_709bc80d789a6f13": 3,
+      "chk_37936f79c5bd1444": 4,
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 1,
+      "chk_c4df90d02157ee7d": 6,
+      "chk_8f6c0bfc6bf79078": 5,
+      "chk_30bb9e8a219b5ac8": 5,
+      "chk_e869f99b1b49ea03": 2,
+      "chk_ff0a35d12a187084": 2,
+      "chk_9bed3be34ceb208a": 2
+    },
+    "a": {
+      "chk_66598321f51539d7": 7,
+      "chk_7a9545a6dead37a6": 14,
+      "chk_36f4542895bf90e4": 13,
+      "chk_0e34e46917a007cb": 16,
+      "chk_709bc80d789a6f13": 17,
+      "chk_37936f79c5bd1444": 9,
+      "chk_0462d8b96cdc0197": 11,
+      "chk_c4df90d02157ee7d": 3,
+      "chk_8f6c0bfc6bf79078": 21,
+      "chk_dced6c0bdd200e61": 15,
+      "chk_30bb9e8a219b5ac8": 19,
+      "chk_e869f99b1b49ea03": 8,
+      "chk_ff0a35d12a187084": 7,
+      "chk_9bed3be34ceb208a": 5
+    },
+    "room": {
+      "chk_66598321f51539d7": 5,
+      "chk_7a9545a6dead37a6": 1
+    },
+    "probability": {
+      "chk_66598321f51539d7": 5,
+      "chk_7a9545a6dead37a6": 1,
+      "chk_e869f99b1b49ea03": 3,
+      "chk_ff0a35d12a187084": 5,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "that": {
+      "chk_66598321f51539d7": 9,
+      "chk_7a9545a6dead37a6": 4,
+      "chk_36f4542895bf90e4": 4,
+      "chk_0e34e46917a007cb": 1,
+      "chk_37936f79c5bd1444": 3,
+      "chk_0462d8b96cdc0197": 3,
+      "chk_c4df90d02157ee7d": 3,
+      "chk_8f6c0bfc6bf79078": 3,
+      "chk_dced6c0bdd200e61": 4,
+      "chk_30bb9e8a219b5ac8": 2,
+      "chk_e869f99b1b49ea03": 1,
+      "chk_ff0a35d12a187084": 5,
+      "chk_9bed3be34ceb208a": 7
+    },
+    "will": {
+      "chk_66598321f51539d7": 4,
+      "chk_7a9545a6dead37a6": 1,
+      "chk_36f4542895bf90e4": 1,
+      "chk_0e34e46917a007cb": 1,
+      "chk_37936f79c5bd1444": 1,
+      "chk_df29ce18bd77c1b6": 3,
+      "chk_0462d8b96cdc0197": 5,
+      "chk_c4df90d02157ee7d": 5,
+      "chk_30bb9e8a219b5ac8": 1,
+      "chk_e869f99b1b49ea03": 1,
+      "chk_ff0a35d12a187084": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "have": {
+      "chk_66598321f51539d7": 8,
+      "chk_7a9545a6dead37a6": 3,
+      "chk_709bc80d789a6f13": 1,
+      "chk_37936f79c5bd1444": 3,
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 2,
+      "chk_c4df90d02157ee7d": 2,
+      "chk_dced6c0bdd200e61": 7,
+      "chk_9bed3be34ceb208a": 2
+    },
+    "same": {
+      "chk_66598321f51539d7": 4,
+      "chk_37936f79c5bd1444": 1,
+      "chk_0462d8b96cdc0197": 1,
+      "chk_e869f99b1b49ea03": 1,
+      "chk_ff0a35d12a187084": 1
+    },
+    "1": {
+      "chk_66598321f51539d7": 7,
+      "chk_7a9545a6dead37a6": 3,
+      "chk_36f4542895bf90e4": 17,
+      "chk_0e34e46917a007cb": 24,
+      "chk_709bc80d789a6f13": 36,
+      "chk_37936f79c5bd1444": 11,
+      "chk_df29ce18bd77c1b6": 9,
+      "chk_0462d8b96cdc0197": 11,
+      "chk_c4df90d02157ee7d": 3,
+      "chk_8f6c0bfc6bf79078": 2,
+      "chk_dced6c0bdd200e61": 6,
+      "chk_30bb9e8a219b5ac8": 10,
+      "chk_e869f99b1b49ea03": 9,
+      "chk_ff0a35d12a187084": 2,
+      "chk_9bed3be34ceb208a": 18
+    },
+    "365": {
+      "chk_66598321f51539d7": 2
+    },
+    "0": {
+      "chk_66598321f51539d7": 10,
+      "chk_7a9545a6dead37a6": 2,
+      "chk_36f4542895bf90e4": 2,
+      "chk_0e34e46917a007cb": 7,
+      "chk_709bc80d789a6f13": 8,
+      "chk_37936f79c5bd1444": 7,
+      "chk_df29ce18bd77c1b6": 8,
+      "chk_0462d8b96cdc0197": 11,
+      "chk_c4df90d02157ee7d": 3,
+      "chk_8f6c0bfc6bf79078": 7,
+      "chk_30bb9e8a219b5ac8": 10,
+      "chk_e869f99b1b49ea03": 11,
+      "chk_ff0a35d12a187084": 1,
+      "chk_9bed3be34ceb208a": 4
+    },
+    "00274": {
+      "chk_66598321f51539d7": 2
+    },
+    "274": {
+      "chk_66598321f51539d7": 1
+    },
+    "different": {
+      "chk_66598321f51539d7": 4,
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "birthdays": {
+      "chk_66598321f51539d7": 5
+    },
+    "9973": {
+      "chk_66598321f51539d7": 1
+    },
+    "99": {
+      "chk_66598321f51539d7": 2,
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_dced6c0bdd200e61": 1
+    },
+    "73": {
+      "chk_66598321f51539d7": 1
+    },
+    "what": {
+      "chk_66598321f51539d7": 1,
+      "chk_ff0a35d12a187084": 6,
+      "chk_9bed3be34ceb208a": 3
+    },
+    "is": {
+      "chk_66598321f51539d7": 4,
+      "chk_7a9545a6dead37a6": 11,
+      "chk_36f4542895bf90e4": 12,
+      "chk_0e34e46917a007cb": 5,
+      "chk_709bc80d789a6f13": 3,
+      "chk_37936f79c5bd1444": 6,
+      "chk_df29ce18bd77c1b6": 3,
+      "chk_0462d8b96cdc0197": 4,
+      "chk_c4df90d02157ee7d": 7,
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_dced6c0bdd200e61": 5,
+      "chk_30bb9e8a219b5ac8": 1,
+      "chk_e869f99b1b49ea03": 3,
+      "chk_ff0a35d12a187084": 20,
+      "chk_9bed3be34ceb208a": 10
+    },
+    "the": {
+      "chk_66598321f51539d7": 7,
+      "chk_7a9545a6dead37a6": 15,
+      "chk_36f4542895bf90e4": 15,
+      "chk_0e34e46917a007cb": 8,
+      "chk_709bc80d789a6f13": 6,
+      "chk_37936f79c5bd1444": 14,
+      "chk_df29ce18bd77c1b6": 10,
+      "chk_0462d8b96cdc0197": 4,
+      "chk_c4df90d02157ee7d": 21,
+      "chk_8f6c0bfc6bf79078": 9,
+      "chk_dced6c0bdd200e61": 10,
+      "chk_30bb9e8a219b5ac8": 4,
+      "chk_e869f99b1b49ea03": 8,
+      "chk_ff0a35d12a187084": 23,
+      "chk_9bed3be34ceb208a": 23
+    },
+    "minimum": {
+      "chk_66598321f51539d7": 2,
+      "chk_7a9545a6dead37a6": 1,
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "number": {
+      "chk_66598321f51539d7": 4,
+      "chk_7a9545a6dead37a6": 2,
+      "chk_37936f79c5bd1444": 2,
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 3,
+      "chk_c4df90d02157ee7d": 2,
+      "chk_8f6c0bfc6bf79078": 5,
+      "chk_dced6c0bdd200e61": 8,
+      "chk_ff0a35d12a187084": 9,
+      "chk_9bed3be34ceb208a": 7
+    },
+    "of": {
+      "chk_66598321f51539d7": 12,
+      "chk_7a9545a6dead37a6": 7,
+      "chk_36f4542895bf90e4": 8,
+      "chk_0e34e46917a007cb": 5,
+      "chk_709bc80d789a6f13": 7,
+      "chk_37936f79c5bd1444": 13,
+      "chk_df29ce18bd77c1b6": 3,
+      "chk_0462d8b96cdc0197": 5,
+      "chk_c4df90d02157ee7d": 8,
+      "chk_8f6c0bfc6bf79078": 7,
+      "chk_dced6c0bdd200e61": 14,
+      "chk_30bb9e8a219b5ac8": 4,
+      "chk_e869f99b1b49ea03": 3,
+      "chk_ff0a35d12a187084": 21,
+      "chk_9bed3be34ceb208a": 16
+    },
+    "should": {
+      "chk_66598321f51539d7": 1
+    },
+    "be": {
+      "chk_66598321f51539d7": 1,
+      "chk_7a9545a6dead37a6": 5,
+      "chk_37936f79c5bd1444": 1,
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 2,
+      "chk_c4df90d02157ee7d": 4,
+      "chk_8f6c0bfc6bf79078": 2,
+      "chk_dced6c0bdd200e61": 2,
+      "chk_30bb9e8a219b5ac8": 1,
+      "chk_e869f99b1b49ea03": 1,
+      "chk_ff0a35d12a187084": 3,
+      "chk_9bed3be34ceb208a": 2
+    },
+    "present": {
+      "chk_66598321f51539d7": 1,
+      "chk_dced6c0bdd200e61": 2,
+      "chk_30bb9e8a219b5ac8": 2
+    },
+    "so": {
+      "chk_66598321f51539d7": 1,
+      "chk_7a9545a6dead37a6": 1,
+      "chk_36f4542895bf90e4": 3,
+      "chk_37936f79c5bd1444": 3,
+      "chk_df29ce18bd77c1b6": 2,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_dced6c0bdd200e61": 2,
+      "chk_9bed3be34ceb208a": 2
+    },
+    "s": {
+      "chk_66598321f51539d7": 4,
+      "chk_7a9545a6dead37a6": 1,
+      "chk_709bc80d789a6f13": 2,
+      "chk_37936f79c5bd1444": 1,
+      "chk_8f6c0bfc6bf79078": 2,
+      "chk_dced6c0bdd200e61": 4,
+      "chk_30bb9e8a219b5ac8": 11,
+      "chk_e869f99b1b49ea03": 29
+    },
+    "50": {
+      "chk_66598321f51539d7": 1
+    },
+    "chance": {
+      "chk_66598321f51539d7": 4,
+      "chk_7a9545a6dead37a6": 1
+    },
+    "having": {
+      "chk_66598321f51539d7": 3,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_dced6c0bdd200e61": 1
+    },
+    "just": {
+      "chk_66598321f51539d7": 1
+    },
+    "50-50": {
+      "chk_66598321f51539d7": 1
+    },
+    "9": {
+      "chk_66598321f51539d7": 1,
+      "chk_dced6c0bdd200e61": 1,
+      "chk_30bb9e8a219b5ac8": 1,
+      "chk_e869f99b1b49ea03": 1
+    },
+    "matching": {
+      "chk_66598321f51539d7": 2,
+      "chk_7a9545a6dead37a6": 1
+    },
+    "include": {
+      "chk_66598321f51539d7": 1,
+      "chk_36f4542895bf90e4": 1,
+      "chk_0e34e46917a007cb": 2,
+      "chk_709bc80d789a6f13": 2,
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 3,
+      "chk_c4df90d02157ee7d": 3,
+      "chk_dced6c0bdd200e61": 1,
+      "chk_30bb9e8a219b5ac8": 3,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "iostream": {
+      "chk_66598321f51539d7": 1,
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1,
+      "chk_0462d8b96cdc0197": 1,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_30bb9e8a219b5ac8": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "using": {
+      "chk_66598321f51539d7": 1,
+      "chk_36f4542895bf90e4": 1,
+      "chk_0e34e46917a007cb": 2,
+      "chk_709bc80d789a6f13": 2,
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 1,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_dced6c0bdd200e61": 1,
+      "chk_30bb9e8a219b5ac8": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "namespace": {
+      "chk_66598321f51539d7": 1,
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1,
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 1,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_30bb9e8a219b5ac8": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "std": {
+      "chk_66598321f51539d7": 1,
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1,
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 1,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_30bb9e8a219b5ac8": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "here": {
+      "chk_66598321f51539d7": 1
+    },
+    "prob": {
+      "chk_66598321f51539d7": 4,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "defines": {
+      "chk_66598321f51539d7": 1
+    },
+    "define": {
+      "chk_66598321f51539d7": 2,
+      "chk_36f4542895bf90e4": 1,
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 2,
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "days": {
+      "chk_66598321f51539d7": 2
+    },
+    "int": {
+      "chk_66598321f51539d7": 4,
+      "chk_7a9545a6dead37a6": 2,
+      "chk_0e34e46917a007cb": 10,
+      "chk_709bc80d789a6f13": 11,
+      "chk_37936f79c5bd1444": 5,
+      "chk_df29ce18bd77c1b6": 10,
+      "chk_0462d8b96cdc0197": 8,
+      "chk_c4df90d02157ee7d": 11,
+      "chk_8f6c0bfc6bf79078": 5,
+      "chk_30bb9e8a219b5ac8": 12,
+      "chk_e869f99b1b49ea03": 7,
+      "chk_9bed3be34ceb208a": 3
+    },
+    "minpeople": {
+      "chk_66598321f51539d7": 1,
+      "chk_7a9545a6dead37a6": 1
+    },
+    "res": {
+      "chk_66598321f51539d7": 5,
+      "chk_0e34e46917a007cb": 4,
+      "chk_709bc80d789a6f13": 4,
+      "chk_37936f79c5bd1444": 4,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_8f6c0bfc6bf79078": 2,
+      "chk_30bb9e8a219b5ac8": 4,
+      "chk_e869f99b1b49ea03": 4
+    },
+    "x": {
+      "chk_66598321f51539d7": 1,
+      "chk_36f4542895bf90e4": 6,
+      "chk_0e34e46917a007cb": 10,
+      "chk_709bc80d789a6f13": 8,
+      "chk_37936f79c5bd1444": 4,
+      "chk_df29ce18bd77c1b6": 3,
+      "chk_8f6c0bfc6bf79078": 8,
+      "chk_dced6c0bdd200e61": 5,
+      "chk_e869f99b1b49ea03": 7,
+      "chk_9bed3be34ceb208a": 4
+    },
+    "pairs": {
+      "chk_66598321f51539d7": 2,
+      "chk_0462d8b96cdc0197": 1
+    },
+    "di": {
+      "chk_66598321f51539d7": 1
+    },
+    "fferent": {
+      "chk_66598321f51539d7": 1
+    },
+    "cnt": {
+      "chk_66598321f51539d7": 8,
+      "chk_7a9545a6dead37a6": 3,
+      "chk_c4df90d02157ee7d": 3,
+      "chk_8f6c0bfc6bf79078": 3,
+      "chk_30bb9e8a219b5ac8": 4,
+      "chk_e869f99b1b49ea03": 1
+    },
+    "count": {
+      "chk_66598321f51539d7": 2,
+      "chk_7a9545a6dead37a6": 1,
+      "chk_c4df90d02157ee7d": 5,
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "such": {
+      "chk_66598321f51539d7": 1,
+      "chk_7a9545a6dead37a6": 2,
+      "chk_36f4542895bf90e4": 2,
+      "chk_0e34e46917a007cb": 1,
+      "chk_0462d8b96cdc0197": 3,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_dced6c0bdd200e61": 2
+    },
+    "all": {
+      "chk_66598321f51539d7": 1,
+      "chk_7a9545a6dead37a6": 1,
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1,
+      "chk_37936f79c5bd1444": 1,
+      "chk_0462d8b96cdc0197": 2,
+      "chk_c4df90d02157ee7d": 4,
+      "chk_30bb9e8a219b5ac8": 2,
+      "chk_e869f99b1b49ea03": 1,
+      "chk_ff0a35d12a187084": 2,
+      "chk_9bed3be34ceb208a": 3
+    },
+    "them": {
+      "chk_66598321f51539d7": 1,
+      "chk_c4df90d02157ee7d": 1
+    },
+    "with": {
+      "chk_66598321f51539d7": 1,
+      "chk_7a9545a6dead37a6": 2,
+      "chk_36f4542895bf90e4": 2,
+      "chk_709bc80d789a6f13": 2,
+      "chk_37936f79c5bd1444": 2,
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 1,
+      "chk_8f6c0bfc6bf79078": 2,
+      "chk_dced6c0bdd200e61": 2,
+      "chk_30bb9e8a219b5ac8": 1,
+      "chk_e869f99b1b49ea03": 2,
+      "chk_ff0a35d12a187084": 1,
+      "chk_9bed3be34ceb208a": 3
+    },
+    "probabbility": {
+      "chk_66598321f51539d7": 1
+    },
+    "5": {
+      "chk_66598321f51539d7": 2,
+      "chk_36f4542895bf90e4": 1,
+      "chk_0e34e46917a007cb": 1,
+      "chk_8f6c0bfc6bf79078": 4,
+      "chk_dced6c0bdd200e61": 14,
+      "chk_30bb9e8a219b5ac8": 2,
+      "chk_e869f99b1b49ea03": 3,
+      "chk_ff0a35d12a187084": 1
+    },
+    "double": {
+      "chk_66598321f51539d7": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "while": {
+      "chk_66598321f51539d7": 1,
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1,
+      "chk_37936f79c5bd1444": 1,
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_30bb9e8a219b5ac8": 2,
+      "chk_e869f99b1b49ea03": 2,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "showing": {
+      "chk_66598321f51539d7": 1
+    },
+    "pair": {
+      "chk_66598321f51539d7": 3,
+      "chk_7a9545a6dead37a6": 2,
+      "chk_0462d8b96cdc0197": 1
+    },
+    "cout": {
+      "chk_66598321f51539d7": 2,
+      "chk_7a9545a6dead37a6": 2,
+      "chk_e869f99b1b49ea03": 2
+    },
+    "endl": {
+      "chk_66598321f51539d7": 2,
+      "chk_7a9545a6dead37a6": 2,
+      "chk_e869f99b1b49ea03": 1
+    },
+    "we": {
+      "chk_66598321f51539d7": 2,
+      "chk_7a9545a6dead37a6": 2,
+      "chk_36f4542895bf90e4": 5,
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1,
+      "chk_37936f79c5bd1444": 1,
+      "chk_df29ce18bd77c1b6": 2,
+      "chk_0462d8b96cdc0197": 8,
+      "chk_c4df90d02157ee7d": 5,
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_dced6c0bdd200e61": 4,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "1-res": {
+      "chk_66598321f51539d7": 1,
+      "chk_7a9545a6dead37a6": 1
+    },
+    "total": {
+      "chk_66598321f51539d7": 2,
+      "chk_7a9545a6dead37a6": 2,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_dced6c0bdd200e61": 1,
+      "chk_30bb9e8a219b5ac8": 2
+    },
+    "then": {
+      "chk_66598321f51539d7": 1,
+      "chk_7a9545a6dead37a6": 2,
+      "chk_36f4542895bf90e4": 2,
+      "chk_0e34e46917a007cb": 1,
+      "chk_37936f79c5bd1444": 2,
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_ff0a35d12a187084": 2,
+      "chk_9bed3be34ceb208a": 2
+    },
+    "n": {
+      "chk_66598321f51539d7": 2,
+      "chk_7a9545a6dead37a6": 6,
+      "chk_36f4542895bf90e4": 3,
+      "chk_0e34e46917a007cb": 8,
+      "chk_709bc80d789a6f13": 12,
+      "chk_37936f79c5bd1444": 12,
+      "chk_df29ce18bd77c1b6": 17,
+      "chk_0462d8b96cdc0197": 18,
+      "chk_c4df90d02157ee7d": 10,
+      "chk_8f6c0bfc6bf79078": 7,
+      "chk_dced6c0bdd200e61": 2,
+      "chk_30bb9e8a219b5ac8": 10,
+      "chk_e869f99b1b49ea03": 20,
+      "chk_ff0a35d12a187084": 1,
+      "chk_9bed3be34ceb208a": 17
+    },
+    "n-1": {
+      "chk_66598321f51539d7": 1,
+      "chk_7a9545a6dead37a6": 1,
+      "chk_36f4542895bf90e4": 1,
+      "chk_0e34e46917a007cb": 5,
+      "chk_709bc80d789a6f13": 3,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_8f6c0bfc6bf79078": 2
+    },
+    "2": {
+      "chk_66598321f51539d7": 2,
+      "chk_7a9545a6dead37a6": 5,
+      "chk_36f4542895bf90e4": 3,
+      "chk_0e34e46917a007cb": 2,
+      "chk_709bc80d789a6f13": 8,
+      "chk_c4df90d02157ee7d": 3,
+      "chk_8f6c0bfc6bf79078": 5,
+      "chk_dced6c0bdd200e61": 15,
+      "chk_30bb9e8a219b5ac8": 5,
+      "chk_e869f99b1b49ea03": 7,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "c": {
+      "chk_66598321f51539d7": 1,
+      "chk_7a9545a6dead37a6": 1,
+      "chk_0e34e46917a007cb": 9,
+      "chk_709bc80d789a6f13": 9,
+      "chk_37936f79c5bd1444": 2,
+      "chk_8f6c0bfc6bf79078": 5,
+      "chk_dced6c0bdd200e61": 2,
+      "chk_30bb9e8a219b5ac8": 3,
+      "chk_e869f99b1b49ea03": 5
+    },
+    "nt": {
+      "chk_66598321f51539d7": 1,
+      "chk_7a9545a6dead37a6": 1
+    },
+    "where": {
+      "chk_66598321f51539d7": 1,
+      "chk_7a9545a6dead37a6": 1,
+      "chk_36f4542895bf90e4": 1,
+      "chk_709bc80d789a6f13": 1,
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_ff0a35d12a187084": 3
+    },
+    "for": {
+      "chk_66598321f51539d7": 1,
+      "chk_7a9545a6dead37a6": 7,
+      "chk_36f4542895bf90e4": 4,
+      "chk_0e34e46917a007cb": 12,
+      "chk_709bc80d789a6f13": 10,
+      "chk_37936f79c5bd1444": 3,
+      "chk_df29ce18bd77c1b6": 8,
+      "chk_0462d8b96cdc0197": 12,
+      "chk_c4df90d02157ee7d": 6,
+      "chk_8f6c0bfc6bf79078": 4,
+      "chk_30bb9e8a219b5ac8": 8,
+      "chk_e869f99b1b49ea03": 7,
+      "chk_ff0a35d12a187084": 6,
+      "chk_9bed3be34ceb208a": 4
+    },
+    "i": {
+      "chk_66598321f51539d7": 6,
+      "chk_7a9545a6dead37a6": 13,
+      "chk_36f4542895bf90e4": 9,
+      "chk_0e34e46917a007cb": 33,
+      "chk_709bc80d789a6f13": 35,
+      "chk_37936f79c5bd1444": 17,
+      "chk_df29ce18bd77c1b6": 25,
+      "chk_0462d8b96cdc0197": 19,
+      "chk_c4df90d02157ee7d": 9,
+      "chk_8f6c0bfc6bf79078": 15,
+      "chk_dced6c0bdd200e61": 2,
+      "chk_30bb9e8a219b5ac8": 29,
+      "chk_e869f99b1b49ea03": 14,
+      "chk_9bed3be34ceb208a": 13
+    },
+    "i-1": {
+      "chk_66598321f51539d7": 1,
+      "chk_7a9545a6dead37a6": 4,
+      "chk_36f4542895bf90e4": 3,
+      "chk_0e34e46917a007cb": 2,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "return": {
+      "chk_66598321f51539d7": 2,
+      "chk_7a9545a6dead37a6": 3,
+      "chk_0e34e46917a007cb": 9,
+      "chk_709bc80d789a6f13": 9,
+      "chk_37936f79c5bd1444": 2,
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 4,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_8f6c0bfc6bf79078": 2,
+      "chk_30bb9e8a219b5ac8": 3,
+      "chk_e869f99b1b49ea03": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "main": {
+      "chk_66598321f51539d7": 1,
+      "chk_7a9545a6dead37a6": 1,
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1,
+      "chk_37936f79c5bd1444": 1,
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 1,
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_30bb9e8a219b5ac8": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "ques": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1,
+      "chk_37936f79c5bd1444": 1,
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 1,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_dced6c0bdd200e61": 1,
+      "chk_ff0a35d12a187084": 7,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "no": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_37936f79c5bd1444": 2,
+      "chk_0462d8b96cdc0197": 1,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "100": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_dced6c0bdd200e61": 1
+    },
+    "solving": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "linear": {
+      "chk_7a9545a6dead37a6": 7,
+      "chk_36f4542895bf90e4": 1,
+      "chk_709bc80d789a6f13": 1
+    },
+    "recurrence": {
+      "chk_7a9545a6dead37a6": 6,
+      "chk_36f4542895bf90e4": 3,
+      "chk_709bc80d789a6f13": 1
+    },
+    "problem": {
+      "chk_7a9545a6dead37a6": 4,
+      "chk_36f4542895bf90e4": 1,
+      "chk_709bc80d789a6f13": 2,
+      "chk_37936f79c5bd1444": 1,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_9bed3be34ceb208a": 3
+    },
+    "generally": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "asking": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "you": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_37936f79c5bd1444": 4,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_ff0a35d12a187084": 2,
+      "chk_9bed3be34ceb208a": 2
+    },
+    "n-th": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_36f4542895bf90e4": 1
+    },
+    "term": {
+      "chk_7a9545a6dead37a6": 4,
+      "chk_36f4542895bf90e4": 1
+    },
+    "it": {
+      "chk_7a9545a6dead37a6": 3,
+      "chk_36f4542895bf90e4": 2,
+      "chk_0e34e46917a007cb": 1,
+      "chk_37936f79c5bd1444": 2,
+      "chk_dced6c0bdd200e61": 2,
+      "chk_ff0a35d12a187084": 2,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "possible": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 1,
+      "chk_dced6c0bdd200e61": 3,
+      "chk_ff0a35d12a187084": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "to": {
+      "chk_7a9545a6dead37a6": 2,
+      "chk_36f4542895bf90e4": 6,
+      "chk_0e34e46917a007cb": 3,
+      "chk_709bc80d789a6f13": 4,
+      "chk_37936f79c5bd1444": 6,
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 4,
+      "chk_c4df90d02157ee7d": 6,
+      "chk_dced6c0bdd200e61": 4,
+      "chk_ff0a35d12a187084": 7,
+      "chk_9bed3be34ceb208a": 7
+    },
+    "solve": {
+      "chk_7a9545a6dead37a6": 2,
+      "chk_36f4542895bf90e4": 1
+    },
+    "dynamic": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "programming": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "small": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "arises": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "when": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_37936f79c5bd1444": 1
+    },
+    "isvery": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "large": {
+      "chk_7a9545a6dead37a6": 2
+    },
+    "definition": {
+      "chk_7a9545a6dead37a6": 3
+    },
+    "first": {
+      "chk_7a9545a6dead37a6": 2,
+      "chk_36f4542895bf90e4": 3,
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 3,
+      "chk_37936f79c5bd1444": 1,
+      "chk_df29ce18bd77c1b6": 2
+    },
+    "let": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_36f4542895bf90e4": 1,
+      "chk_0e34e46917a007cb": 1,
+      "chk_37936f79c5bd1444": 1,
+      "chk_dced6c0bdd200e61": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "start": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_37936f79c5bd1444": 1
+    },
+    "relation": {
+      "chk_7a9545a6dead37a6": 4,
+      "chk_36f4542895bf90e4": 1
+    },
+    "function": {
+      "chk_7a9545a6dead37a6": 3,
+      "chk_36f4542895bf90e4": 1,
+      "chk_0e34e46917a007cb": 1,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_e869f99b1b49ea03": 2
+    },
+    "or": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_8f6c0bfc6bf79078": 2,
+      "chk_dced6c0bdd200e61": 10,
+      "chk_30bb9e8a219b5ac8": 2
+    },
+    "sequence": {
+      "chk_7a9545a6dead37a6": 8,
+      "chk_36f4542895bf90e4": 2,
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1
+    },
+    "each": {
+      "chk_7a9545a6dead37a6": 3,
+      "chk_37936f79c5bd1444": 1,
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_c4df90d02157ee7d": 5,
+      "chk_e869f99b1b49ea03": 1,
+      "chk_ff0a35d12a187084": 1,
+      "chk_9bed3be34ceb208a": 3
+    },
+    "combination": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "previous": {
+      "chk_7a9545a6dead37a6": 4,
+      "chk_709bc80d789a6f13": 1,
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "terms": {
+      "chk_7a9545a6dead37a6": 7,
+      "chk_37936f79c5bd1444": 1
+    },
+    "can": {
+      "chk_7a9545a6dead37a6": 2,
+      "chk_36f4542895bf90e4": 2,
+      "chk_37936f79c5bd1444": 1,
+      "chk_0462d8b96cdc0197": 1,
+      "chk_c4df90d02157ee7d": 2,
+      "chk_8f6c0bfc6bf79078": 2,
+      "chk_dced6c0bdd200e61": 1,
+      "chk_e869f99b1b49ea03": 1
+    },
+    "described": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "as": {
+      "chk_7a9545a6dead37a6": 4,
+      "chk_36f4542895bf90e4": 2,
+      "chk_dced6c0bdd200e61": 2,
+      "chk_ff0a35d12a187084": 1
+    },
+    "famous": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "example": {
+      "chk_7a9545a6dead37a6": 3,
+      "chk_36f4542895bf90e4": 3,
+      "chk_0e34e46917a007cb": 1,
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_e869f99b1b49ea03": 1,
+      "chk_ff0a35d12a187084": 1
+    },
+    "fibonacci": {
+      "chk_7a9545a6dead37a6": 4,
+      "chk_36f4542895bf90e4": 4
+    },
+    "f": {
+      "chk_7a9545a6dead37a6": 17,
+      "chk_36f4542895bf90e4": 15,
+      "chk_0e34e46917a007cb": 2,
+      "chk_30bb9e8a219b5ac8": 12,
+      "chk_e869f99b1b49ea03": 13
+    },
+    "i-": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "i-2": {
+      "chk_7a9545a6dead37a6": 5,
+      "chk_36f4542895bf90e4": 3,
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1
+    },
+    "means": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "only": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_0462d8b96cdc0197": 2,
+      "chk_9bed3be34ceb208a": 2
+    },
+    "multiplied": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "by": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_36f4542895bf90e4": 2,
+      "chk_37936f79c5bd1444": 3,
+      "chk_0462d8b96cdc0197": 2,
+      "chk_c4df90d02157ee7d": 2,
+      "chk_8f6c0bfc6bf79078": 7,
+      "chk_dced6c0bdd200e61": 4,
+      "chk_e869f99b1b49ea03": 2,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "constant": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_36f4542895bf90e4": 1
+    },
+    "possibly": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "zero": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "and": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_36f4542895bf90e4": 3,
+      "chk_709bc80d789a6f13": 1,
+      "chk_37936f79c5bd1444": 2,
+      "chk_df29ce18bd77c1b6": 5,
+      "chk_0462d8b96cdc0197": 4,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_8f6c0bfc6bf79078": 3,
+      "chk_dced6c0bdd200e61": 4,
+      "chk_e869f99b1b49ea03": 1,
+      "chk_ff0a35d12a187084": 4,
+      "chk_9bed3be34ceb208a": 3
+    },
+    "nothing": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "else": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1,
+      "chk_37936f79c5bd1444": 1,
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "this": {
+      "chk_7a9545a6dead37a6": 3,
+      "chk_36f4542895bf90e4": 2,
+      "chk_0e34e46917a007cb": 2,
+      "chk_709bc80d789a6f13": 2,
+      "chk_df29ce18bd77c1b6": 2,
+      "chk_c4df90d02157ee7d": 2,
+      "chk_dced6c0bdd200e61": 2,
+      "chk_e869f99b1b49ea03": 2,
+      "chk_9bed3be34ceb208a": 4
+    },
+    "not": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_c4df90d02157ee7d": 4,
+      "chk_8f6c0bfc6bf79078": 2,
+      "chk_dced6c0bdd200e61": 5,
+      "chk_30bb9e8a219b5ac8": 6,
+      "chk_ff0a35d12a187084": 4,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "given": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_36f4542895bf90e4": 1,
+      "chk_37936f79c5bd1444": 1,
+      "chk_0462d8b96cdc0197": 1,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_dced6c0bdd200e61": 1,
+      "chk_e869f99b1b49ea03": 2
+    },
+    "defined": {
+      "chk_7a9545a6dead37a6": 2
+    },
+    "compute": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_36f4542895bf90e4": 2,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "may": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_36f4542895bf90e4": 1,
+      "chk_dced6c0bdd200e61": 1
+    },
+    "very": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "how": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_0462d8b96cdc0197": 1,
+      "chk_c4df90d02157ee7d": 2,
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "break": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "four": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_0462d8b96cdc0197": 1,
+      "chk_ff0a35d12a187084": 1
+    },
+    "steps": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "used": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_c4df90d02157ee7d": 5
+    },
+    "an": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_709bc80d789a6f13": 2,
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "step": {
+      "chk_7a9545a6dead37a6": 2,
+      "chk_36f4542895bf90e4": 2,
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1
+    },
+    "determine": {
+      "chk_7a9545a6dead37a6": 2,
+      "chk_36f4542895bf90e4": 2,
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 3
+    },
+    "k": {
+      "chk_7a9545a6dead37a6": 8,
+      "chk_36f4542895bf90e4": 12,
+      "chk_0e34e46917a007cb": 30,
+      "chk_709bc80d789a6f13": 26,
+      "chk_37936f79c5bd1444": 4,
+      "chk_0462d8b96cdc0197": 7,
+      "chk_ff0a35d12a187084": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "on": {
+      "chk_7a9545a6dead37a6": 3,
+      "chk_36f4542895bf90e4": 2,
+      "chk_ff0a35d12a187084": 1
+    },
+    "which": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_0462d8b96cdc0197": 1,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_dced6c0bdd200e61": 1,
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "depends": {
+      "chk_7a9545a6dead37a6": 2
+    },
+    "more": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_37936f79c5bd1444": 2,
+      "chk_c4df90d02157ee7d": 3,
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "precisely": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "integer": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "doesn": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "t": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_36f4542895bf90e4": 5,
+      "chk_0e34e46917a007cb": 14,
+      "chk_709bc80d789a6f13": 15,
+      "chk_37936f79c5bd1444": 9,
+      "chk_df29ce18bd77c1b6": 4,
+      "chk_0462d8b96cdc0197": 2,
+      "chk_8f6c0bfc6bf79078": 2,
+      "chk_e869f99b1b49ea03": 2,
+      "chk_9bed3be34ceb208a": 2
+    },
+    "depend": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "i-m": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "m": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 2,
+      "chk_37936f79c5bd1444": 2,
+      "chk_8f6c0bfc6bf79078": 3,
+      "chk_dced6c0bdd200e61": 2,
+      "chk_30bb9e8a219b5ac8": 42,
+      "chk_e869f99b1b49ea03": 66
+    },
+    "because": {
+      "chk_7a9545a6dead37a6": 2,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "therefore": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_36f4542895bf90e4": 1,
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "way": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "careful": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "missing": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_dced6c0bdd200e61": 1
+    },
+    "though": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "2f": {
+      "chk_7a9545a6dead37a6": 2,
+      "chk_36f4542895bf90e4": 1,
+      "chk_0e34e46917a007cb": 1
+    },
+    "i-4": {
+      "chk_7a9545a6dead37a6": 2
+    },
+    "has": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_36f4542895bf90e4": 1,
+      "chk_37936f79c5bd1444": 2,
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_c4df90d02157ee7d": 3,
+      "chk_dced6c0bdd200e61": 1,
+      "chk_30bb9e8a219b5ac8": 1,
+      "chk_e869f99b1b49ea03": 1,
+      "chk_9bed3be34ceb208a": 2
+    },
+    "4": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_36f4542895bf90e4": 1,
+      "chk_0462d8b96cdc0197": 2,
+      "chk_dced6c0bdd200e61": 1,
+      "chk_e869f99b1b49ea03": 2,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "rewritten": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "explicitly": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "0f": {
+      "chk_7a9545a6dead37a6": 2
+    },
+    "i-3": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_36f4542895bf90e4": 1
+    },
+    "1f": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_36f4542895bf90e4": 2
+    },
+    "vector": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_36f4542895bf90e4": 3,
+      "chk_0e34e46917a007cb": 26,
+      "chk_709bc80d789a6f13": 11,
+      "chk_df29ce18bd77c1b6": 5,
+      "chk_0462d8b96cdc0197": 2,
+      "chk_c4df90d02157ee7d": 3
+    },
+    "f1": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_36f4542895bf90e4": 2,
+      "chk_0e34e46917a007cb": 6,
+      "chk_709bc80d789a6f13": 8,
+      "chk_37936f79c5bd1444": 2
+    },
+    "initial": {
+      "chk_7a9545a6dead37a6": 2,
+      "chk_36f4542895bf90e4": 1,
+      "chk_709bc80d789a6f13": 1
+    },
+    "values": {
+      "chk_7a9545a6dead37a6": 2,
+      "chk_36f4542895bf90e4": 2,
+      "chk_709bc80d789a6f13": 1,
+      "chk_df29ce18bd77c1b6": 2,
+      "chk_0462d8b96cdc0197": 1,
+      "chk_e869f99b1b49ea03": 1,
+      "chk_ff0a35d12a187084": 1
+    },
+    "must": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "otherwise": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_36f4542895bf90e4": 1
+    },
+    "whole": {
+      "chk_7a9545a6dead37a6": 1,
+      "chk_c4df90d02157ee7d": 1
+    },
+    "undefined": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "well-known": {
+      "chk_7a9545a6dead37a6": 1
+    },
+    "note": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_dced6c0bdd200e61": 2,
+      "chk_ff0a35d12a187084": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "indexing": {
+      "chk_36f4542895bf90e4": 1
+    },
+    "from": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_c4df90d02157ee7d": 3,
+      "chk_9bed3be34ceb208a": 2
+    },
+    "column": {
+      "chk_36f4542895bf90e4": 2
+    },
+    "fi": {
+      "chk_36f4542895bf90e4": 2
+    },
+    "matrix": {
+      "chk_36f4542895bf90e4": 8,
+      "chk_0e34e46917a007cb": 7,
+      "chk_709bc80d789a6f13": 13,
+      "chk_37936f79c5bd1444": 1
+    },
+    "whose": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_dced6c0bdd200e61": 2
+    },
+    "row": {
+      "chk_36f4542895bf90e4": 5,
+      "chk_0e34e46917a007cb": 3,
+      "chk_709bc80d789a6f13": 5,
+      "chk_37936f79c5bd1444": 1
+    },
+    "second": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "until": {
+      "chk_36f4542895bf90e4": 1
+    },
+    "k-th": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "k-1": {
+      "chk_36f4542895bf90e4": 2
+    },
+    "through": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "3": {
+      "chk_36f4542895bf90e4": 3,
+      "chk_0462d8b96cdc0197": 1,
+      "chk_8f6c0bfc6bf79078": 4,
+      "chk_dced6c0bdd200e61": 15,
+      "chk_30bb9e8a219b5ac8": 2,
+      "chk_e869f99b1b49ea03": 6,
+      "chk_ff0a35d12a187084": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "transformation": {
+      "chk_36f4542895bf90e4": 4,
+      "chk_0e34e46917a007cb": 2
+    },
+    "construct": {
+      "chk_36f4542895bf90e4": 2,
+      "chk_0e34e46917a007cb": 1
+    },
+    "called": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "suppose": {
+      "chk_36f4542895bf90e4": 1
+    },
+    "c1f": {
+      "chk_36f4542895bf90e4": 2
+    },
+    "c2f": {
+      "chk_36f4542895bf90e4": 2
+    },
+    "c3f": {
+      "chk_36f4542895bf90e4": 2
+    },
+    "ckf": {
+      "chk_36f4542895bf90e4": 2
+    },
+    "i-k": {
+      "chk_36f4542895bf90e4": 1
+    },
+    "putting": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_37936f79c5bd1444": 1
+    },
+    "k-2": {
+      "chk_36f4542895bf90e4": 1
+    },
+    "hence": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_dced6c0bdd200e61": 1,
+      "chk_e869f99b1b49ea03": 1
+    },
+    "c1": {
+      "chk_36f4542895bf90e4": 1
+    },
+    "c2": {
+      "chk_36f4542895bf90e4": 1
+    },
+    "fn": {
+      "chk_36f4542895bf90e4": 3
+    },
+    "obtain": {
+      "chk_36f4542895bf90e4": 4,
+      "chk_37936f79c5bd1444": 1
+    },
+    "any": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_37936f79c5bd1444": 1,
+      "chk_0462d8b96cdc0197": 2,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_dced6c0bdd200e61": 1,
+      "chk_9bed3be34ceb208a": 2
+    },
+    "repeatedly": {
+      "chk_36f4542895bf90e4": 1
+    },
+    "multiplying": {
+      "chk_36f4542895bf90e4": 2
+    },
+    "f2": {
+      "chk_36f4542895bf90e4": 1
+    },
+    "f3": {
+      "chk_36f4542895bf90e4": 1
+    },
+    "general": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "original": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_37936f79c5bd1444": 1
+    },
+    "now": {
+      "chk_36f4542895bf90e4": 3,
+      "chk_0e34e46917a007cb": 2,
+      "chk_709bc80d789a6f13": 1,
+      "chk_37936f79c5bd1444": 2,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "almost": {
+      "chk_36f4542895bf90e4": 1
+    },
+    "solved": {
+      "chk_36f4542895bf90e4": 1
+    },
+    "above": {
+      "chk_36f4542895bf90e4": 1
+    },
+    "exactly": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_0462d8b96cdc0197": 1
+    },
+    "case": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1,
+      "chk_37936f79c5bd1444": 1,
+      "chk_8f6c0bfc6bf79078": 2
+    },
+    "our": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1,
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "use": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1,
+      "chk_37936f79c5bd1444": 1,
+      "chk_0462d8b96cdc0197": 1,
+      "chk_c4df90d02157ee7d": 1
+    },
+    "exponentiation": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_0e34e46917a007cb": 2,
+      "chk_709bc80d789a6f13": 2,
+      "chk_37936f79c5bd1444": 1
+    },
+    "squaring": {
+      "chk_36f4542895bf90e4": 1
+    },
+    "method": {
+      "chk_36f4542895bf90e4": 2,
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "works": {
+      "chk_36f4542895bf90e4": 1
+    },
+    "o": {
+      "chk_36f4542895bf90e4": 3,
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 1
+    },
+    "log": {
+      "chk_36f4542895bf90e4": 2,
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "time": {
+      "chk_36f4542895bf90e4": 3,
+      "chk_709bc80d789a6f13": 1,
+      "chk_c4df90d02157ee7d": 1
+    },
+    "p": {
+      "chk_36f4542895bf90e4": 6,
+      "chk_0e34e46917a007cb": 4,
+      "chk_709bc80d789a6f13": 4,
+      "chk_37936f79c5bd1444": 11,
+      "chk_dced6c0bdd200e61": 5,
+      "chk_30bb9e8a219b5ac8": 23,
+      "chk_e869f99b1b49ea03": 34,
+      "chk_ff0a35d12a187084": 5,
+      "chk_9bed3be34ceb208a": 4
+    },
+    "p-1": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1
+    },
+    "odd": {
+      "chk_36f4542895bf90e4": 1
+    },
+    "matrices": {
+      "chk_36f4542895bf90e4": 1
+    },
+    "takes": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "standard": {
+      "chk_36f4542895bf90e4": 1
+    },
+    "overall": {
+      "chk_36f4542895bf90e4": 1
+    },
+    "complexity": {
+      "chk_36f4542895bf90e4": 1
+    },
+    "variation": {
+      "chk_36f4542895bf90e4": 1
+    },
+    "e": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1,
+      "chk_37936f79c5bd1444": 1,
+      "chk_0462d8b96cdc0197": 1,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_8f6c0bfc6bf79078": 2,
+      "chk_e869f99b1b49ea03": 2,
+      "chk_ff0a35d12a187084": 1,
+      "chk_9bed3be34ceb208a": 10
+    },
+    "form": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_0e34e46917a007cb": 1,
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "variant": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_0e34e46917a007cb": 1
+    },
+    "enhanced": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_0e34e46917a007cb": 1
+    },
+    "remember": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_0e34e46917a007cb": 1
+    },
+    "value": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_0e34e46917a007cb": 1,
+      "chk_dced6c0bdd200e61": 1,
+      "chk_30bb9e8a219b5ac8": 1,
+      "chk_e869f99b1b49ea03": 3,
+      "chk_ff0a35d12a187084": 6
+    },
+    "d": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_0e34e46917a007cb": 1,
+      "chk_37936f79c5bd1444": 2,
+      "chk_df29ce18bd77c1b6": 5,
+      "chk_0462d8b96cdc0197": 2,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_8f6c0bfc6bf79078": 6,
+      "chk_dced6c0bdd200e61": 4,
+      "chk_30bb9e8a219b5ac8": 3,
+      "chk_e869f99b1b49ea03": 10,
+      "chk_9bed3be34ceb208a": 2
+    },
+    "size": {
+      "chk_36f4542895bf90e4": 2,
+      "chk_0e34e46917a007cb": 2,
+      "chk_37936f79c5bd1444": 1,
+      "chk_c4df90d02157ee7d": 2
+    },
+    "want": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_0e34e46917a007cb": 1
+    },
+    "become": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_0e34e46917a007cb": 1
+    },
+    "3f": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_0e34e46917a007cb": 1
+    },
+    "equation": {
+      "chk_36f4542895bf90e4": 1,
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1
+    },
+    "recursive": {
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1
+    },
+    "http": {
+      "chk_0e34e46917a007cb": 1,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "www": {
+      "chk_0e34e46917a007cb": 1,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "spoj": {
+      "chk_0e34e46917a007cb": 1,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_9bed3be34ceb208a": 2
+    },
+    "com": {
+      "chk_0e34e46917a007cb": 1,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "problems": {
+      "chk_0e34e46917a007cb": 1,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_ff0a35d12a187084": 1
+    },
+    "seq": {
+      "chk_0e34e46917a007cb": 1
+    },
+    "typedef": {
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1,
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "long": {
+      "chk_0e34e46917a007cb": 2,
+      "chk_709bc80d789a6f13": 2,
+      "chk_0462d8b96cdc0197": 4,
+      "chk_c4df90d02157ee7d": 4,
+      "chk_30bb9e8a219b5ac8": 2
+    },
+    "ll": {
+      "chk_0e34e46917a007cb": 21,
+      "chk_709bc80d789a6f13": 13,
+      "chk_37936f79c5bd1444": 3,
+      "chk_30bb9e8a219b5ac8": 5,
+      "chk_e869f99b1b49ea03": 1
+    },
+    "mod": {
+      "chk_0e34e46917a007cb": 3,
+      "chk_709bc80d789a6f13": 3,
+      "chk_37936f79c5bd1444": 4,
+      "chk_30bb9e8a219b5ac8": 7,
+      "chk_e869f99b1b49ea03": 9
+    },
+    "1000000000": {
+      "chk_0e34e46917a007cb": 1
+    },
+    "b": {
+      "chk_0e34e46917a007cb": 9,
+      "chk_709bc80d789a6f13": 9,
+      "chk_37936f79c5bd1444": 4,
+      "chk_8f6c0bfc6bf79078": 12,
+      "chk_dced6c0bdd200e61": 2,
+      "chk_30bb9e8a219b5ac8": 10,
+      "chk_e869f99b1b49ea03": 5
+    },
+    "multiplication": {
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1
+    },
+    "mul": {
+      "chk_0e34e46917a007cb": 3,
+      "chk_709bc80d789a6f13": 3
+    },
+    "vec": {
+      "chk_0e34e46917a007cb": 1
+    },
+    "tor": {
+      "chk_0e34e46917a007cb": 1
+    },
+    "j": {
+      "chk_0e34e46917a007cb": 15,
+      "chk_709bc80d789a6f13": 19,
+      "chk_37936f79c5bd1444": 5,
+      "chk_0462d8b96cdc0197": 7,
+      "chk_30bb9e8a219b5ac8": 9
+    },
+    "od": {
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1,
+      "chk_e869f99b1b49ea03": 1
+    },
+    "finding": {
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1,
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "pow": {
+      "chk_0e34e46917a007cb": 4,
+      "chk_709bc80d789a6f13": 4,
+      "chk_37936f79c5bd1444": 1
+    },
+    "fib": {
+      "chk_0e34e46917a007cb": 2,
+      "chk_709bc80d789a6f13": 2,
+      "chk_37936f79c5bd1444": 4
+    },
+    "base": {
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1
+    },
+    "less": {
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1,
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "than": {
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1,
+      "chk_37936f79c5bd1444": 2,
+      "chk_c4df90d02157ee7d": 2,
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "answer": {
+      "chk_0e34e46917a007cb": 2,
+      "chk_709bc80d789a6f13": 2,
+      "chk_37936f79c5bd1444": 1,
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_c4df90d02157ee7d": 2,
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "lies": {
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1
+    },
+    "already": {
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1,
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_dced6c0bdd200e61": 1,
+      "chk_9bed3be34ceb208a": 2
+    },
+    "created": {
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1
+    },
+    "create": {
+      "chk_0e34e46917a007cb": 1
+    },
+    "put": {
+      "chk_0e34e46917a007cb": 2,
+      "chk_709bc80d789a6f13": 3,
+      "chk_37936f79c5bd1444": 2
+    },
+    "positions": {
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1,
+      "chk_37936f79c5bd1444": 1,
+      "chk_0462d8b96cdc0197": 1
+    },
+    "continue": {
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 3,
+      "chk_37936f79c5bd1444": 1,
+      "chk_c4df90d02157ee7d": 2,
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "last": {
+      "chk_0e34e46917a007cb": 2,
+      "chk_709bc80d789a6f13": 2
+    },
+    "coefficient": {
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1
+    },
+    "find": {
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1,
+      "chk_37936f79c5bd1444": 2,
+      "chk_0462d8b96cdc0197": 3,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_dced6c0bdd200e61": 3
+    },
+    "scanf": {
+      "chk_0e34e46917a007cb": 5,
+      "chk_709bc80d789a6f13": 5,
+      "chk_37936f79c5bd1444": 5,
+      "chk_df29ce18bd77c1b6": 3,
+      "chk_0462d8b96cdc0197": 2,
+      "chk_8f6c0bfc6bf79078": 3,
+      "chk_e869f99b1b49ea03": 2,
+      "chk_9bed3be34ceb208a": 2
+    },
+    "lld": {
+      "chk_0e34e46917a007cb": 6,
+      "chk_709bc80d789a6f13": 6,
+      "chk_37936f79c5bd1444": 6,
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_e869f99b1b49ea03": 1
+    },
+    "t--": {
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1,
+      "chk_37936f79c5bd1444": 1,
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_e869f99b1b49ea03": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "push_back": {
+      "chk_0e34e46917a007cb": 2,
+      "chk_709bc80d789a6f13": 2,
+      "chk_37936f79c5bd1444": 2,
+      "chk_df29ce18bd77c1b6": 3,
+      "chk_0462d8b96cdc0197": 1,
+      "chk_8f6c0bfc6bf79078": 4
+    },
+    "printf": {
+      "chk_0e34e46917a007cb": 1,
+      "chk_709bc80d789a6f13": 1,
+      "chk_37936f79c5bd1444": 1,
+      "chk_df29ce18bd77c1b6": 3,
+      "chk_0462d8b96cdc0197": 6,
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_e869f99b1b49ea03": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "clear": {
+      "chk_0e34e46917a007cb": 2,
+      "chk_709bc80d789a6f13": 2,
+      "chk_37936f79c5bd1444": 2,
+      "chk_df29ce18bd77c1b6": 2,
+      "chk_0462d8b96cdc0197": 2,
+      "chk_8f6c0bfc6bf79078": 2
+    },
+    "version": {
+      "chk_709bc80d789a6f13": 2
+    },
+    "ii": {
+      "chk_709bc80d789a6f13": 1
+    },
+    "slightly": {
+      "chk_709bc80d789a6f13": 1
+    },
+    "harder": {
+      "chk_709bc80d789a6f13": 1
+    },
+    "instead": {
+      "chk_709bc80d789a6f13": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "determining": {
+      "chk_709bc80d789a6f13": 2
+    },
+    "am": {
+      "chk_709bc80d789a6f13": 2
+    },
+    "series": {
+      "chk_709bc80d789a6f13": 1
+    },
+    "si": {
+      "chk_709bc80d789a6f13": 2
+    },
+    "a1": {
+      "chk_709bc80d789a6f13": 1,
+      "chk_37936f79c5bd1444": 3,
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "a2": {
+      "chk_709bc80d789a6f13": 1,
+      "chk_37936f79c5bd1444": 2,
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "a3": {
+      "chk_709bc80d789a6f13": 1,
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "ai": {
+      "chk_709bc80d789a6f13": 2,
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "s0": {
+      "chk_709bc80d789a6f13": 1
+    },
+    "reduces": {
+      "chk_709bc80d789a6f13": 1
+    },
+    "sn": {
+      "chk_709bc80d789a6f13": 3
+    },
+    "sm-1": {
+      "chk_709bc80d789a6f13": 3
+    },
+    "itself": {
+      "chk_709bc80d789a6f13": 1
+    },
+    "si-1": {
+      "chk_709bc80d789a6f13": 1
+    },
+    "final": {
+      "chk_709bc80d789a6f13": 1,
+      "chk_c4df90d02157ee7d": 2,
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "would": {
+      "chk_709bc80d789a6f13": 1,
+      "chk_9bed3be34ceb208a": 2
+    },
+    "look": {
+      "chk_709bc80d789a6f13": 1
+    },
+    "like": {
+      "chk_709bc80d789a6f13": 1
+    },
+    "m-1": {
+      "chk_709bc80d789a6f13": 1,
+      "chk_37936f79c5bd1444": 1
+    },
+    "code": {
+      "chk_709bc80d789a6f13": 1,
+      "chk_df29ce18bd77c1b6": 2,
+      "chk_0462d8b96cdc0197": 2,
+      "chk_30bb9e8a219b5ac8": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "at": {
+      "chk_709bc80d789a6f13": 1,
+      "chk_37936f79c5bd1444": 2,
+      "chk_0462d8b96cdc0197": 2,
+      "chk_ff0a35d12a187084": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "k-": {
+      "chk_709bc80d789a6f13": 1
+    },
+    "tot": {
+      "chk_37936f79c5bd1444": 4
+    },
+    "handle": {
+      "chk_37936f79c5bd1444": 1
+    },
+    "negative": {
+      "chk_37936f79c5bd1444": 2
+    },
+    "becomes": {
+      "chk_37936f79c5bd1444": 1,
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "pigeonhole": {
+      "chk_37936f79c5bd1444": 4,
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 3,
+      "chk_c4df90d02157ee7d": 1
+    },
+    "principle": {
+      "chk_37936f79c5bd1444": 2,
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 3,
+      "chk_c4df90d02157ee7d": 2,
+      "chk_8f6c0bfc6bf79078": 3,
+      "chk_30bb9e8a219b5ac8": 2
+    },
+    "fairly": {
+      "chk_37936f79c5bd1444": 1
+    },
+    "simple": {
+      "chk_37936f79c5bd1444": 1
+    },
+    "idea": {
+      "chk_37936f79c5bd1444": 1
+    },
+    "grasp": {
+      "chk_37936f79c5bd1444": 1
+    },
+    "say": {
+      "chk_37936f79c5bd1444": 1,
+      "chk_0462d8b96cdc0197": 1,
+      "chk_dced6c0bdd200e61": 2
+    },
+    "7": {
+      "chk_37936f79c5bd1444": 1,
+      "chk_dced6c0bdd200e61": 2
+    },
+    "pigeons": {
+      "chk_37936f79c5bd1444": 4
+    },
+    "6": {
+      "chk_37936f79c5bd1444": 1,
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_e869f99b1b49ea03": 5
+    },
+    "pigeonholes": {
+      "chk_37936f79c5bd1444": 3
+    },
+    "decide": {
+      "chk_37936f79c5bd1444": 1
+    },
+    "one": {
+      "chk_37936f79c5bd1444": 4,
+      "chk_df29ce18bd77c1b6": 2,
+      "chk_c4df90d02157ee7d": 3,
+      "chk_ff0a35d12a187084": 6
+    },
+    "into": {
+      "chk_37936f79c5bd1444": 2,
+      "chk_c4df90d02157ee7d": 1
+    },
+    "pigeon": {
+      "chk_37936f79c5bd1444": 1
+    },
+    "left": {
+      "chk_37936f79c5bd1444": 1
+    },
+    "pp": {
+      "chk_37936f79c5bd1444": 1
+    },
+    "point": {
+      "chk_37936f79c5bd1444": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "least": {
+      "chk_37936f79c5bd1444": 2,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "atleast": {
+      "chk_37936f79c5bd1444": 1,
+      "chk_0462d8b96cdc0197": 1,
+      "chk_dced6c0bdd200e61": 2
+    },
+    "ex": {
+      "chk_37936f79c5bd1444": 1,
+      "chk_30bb9e8a219b5ac8": 1,
+      "chk_e869f99b1b49ea03": 1
+    },
+    "hair": {
+      "chk_37936f79c5bd1444": 6
+    },
+    "counting": {
+      "chk_37936f79c5bd1444": 1
+    },
+    "amount": {
+      "chk_37936f79c5bd1444": 2
+    },
+    "expressed": {
+      "chk_37936f79c5bd1444": 1
+    },
+    "strands": {
+      "chk_37936f79c5bd1444": 3
+    },
+    "average": {
+      "chk_37936f79c5bd1444": 1,
+      "chk_ff0a35d12a187084": 1
+    },
+    "human": {
+      "chk_37936f79c5bd1444": 2
+    },
+    "head": {
+      "chk_37936f79c5bd1444": 2,
+      "chk_ff0a35d12a187084": 1
+    },
+    "about": {
+      "chk_37936f79c5bd1444": 1
+    },
+    "150": {
+      "chk_37936f79c5bd1444": 1
+    },
+    "000": {
+      "chk_37936f79c5bd1444": 5
+    },
+    "safe": {
+      "chk_37936f79c5bd1444": 1
+    },
+    "assume": {
+      "chk_37936f79c5bd1444": 1
+    },
+    "since": {
+      "chk_37936f79c5bd1444": 1,
+      "chk_dced6c0bdd200e61": 2
+    },
+    "population": {
+      "chk_37936f79c5bd1444": 1
+    },
+    "delhi": {
+      "chk_37936f79c5bd1444": 2
+    },
+    "divisible": {
+      "chk_37936f79c5bd1444": 2,
+      "chk_8f6c0bfc6bf79078": 7,
+      "chk_dced6c0bdd200e61": 4
+    },
+    "subset": {
+      "chk_37936f79c5bd1444": 2
+    },
+    "non-empty": {
+      "chk_37936f79c5bd1444": 1
+    },
+    "multiset": {
+      "chk_37936f79c5bd1444": 2
+    },
+    "sum": {
+      "chk_37936f79c5bd1444": 1,
+      "chk_df29ce18bd77c1b6": 4,
+      "chk_dced6c0bdd200e61": 1
+    },
+    "elements": {
+      "chk_37936f79c5bd1444": 1,
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 1,
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_dced6c0bdd200e61": 1
+    },
+    "hint": {
+      "chk_37936f79c5bd1444": 1,
+      "chk_0462d8b96cdc0197": 1
+    },
+    "b-a": {
+      "chk_37936f79c5bd1444": 1
+    },
+    "denote": {
+      "chk_37936f79c5bd1444": 1
+    },
+    "ak": {
+      "chk_37936f79c5bd1444": 1
+    },
+    "bk": {
+      "chk_37936f79c5bd1444": 1
+    },
+    "b0": {
+      "chk_37936f79c5bd1444": 1,
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "b1": {
+      "chk_37936f79c5bd1444": 1,
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "b2": {
+      "chk_37936f79c5bd1444": 1
+    },
+    "bn": {
+      "chk_df29ce18bd77c1b6": 2
+    },
+    "a4": {
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "al": {
+      "chk_df29ce18bd77c1b6": 2
+    },
+    "ar": {
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "br": {
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "bl-1": {
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "equal": {
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 1
+    },
+    "residues": {
+      "chk_df29ce18bd77c1b6": 2
+    },
+    "modulo": {
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_dced6c0bdd200e61": 1
+    },
+    "among": {
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "take": {
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 2,
+      "chk_e869f99b1b49ea03": 1
+    },
+    "l-1": {
+      "chk_df29ce18bd77c1b6": 2
+    },
+    "r": {
+      "chk_df29ce18bd77c1b6": 7,
+      "chk_0462d8b96cdc0197": 3,
+      "chk_dced6c0bdd200e61": 6,
+      "chk_30bb9e8a219b5ac8": 16,
+      "chk_e869f99b1b49ea03": 31
+    },
+    "required": {
+      "chk_df29ce18bd77c1b6": 2,
+      "chk_ff0a35d12a187084": 2,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "subsegment": {
+      "chk_df29ce18bd77c1b6": 2
+    },
+    "found": {
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "bi": {
+      "chk_df29ce18bd77c1b6": 2
+    },
+    "according": {
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "always": {
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 1,
+      "chk_ff0a35d12a187084": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "exist": {
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "bits": {
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 1
+    },
+    "stdc": {
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "h": {
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 1,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "1e6": {
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "10": {
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_c4df90d02157ee7d": 2,
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_dced6c0bdd200e61": 1,
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "pos": {
+      "chk_df29ce18bd77c1b6": 6,
+      "chk_0462d8b96cdc0197": 1
+    },
+    "v": {
+      "chk_df29ce18bd77c1b6": 4,
+      "chk_0462d8b96cdc0197": 7,
+      "chk_c4df90d02157ee7d": 11,
+      "chk_8f6c0bfc6bf79078": 4
+    },
+    "pre": {
+      "chk_df29ce18bd77c1b6": 10,
+      "chk_0462d8b96cdc0197": 1
+    },
+    "l": {
+      "chk_df29ce18bd77c1b6": 6,
+      "chk_0462d8b96cdc0197": 7,
+      "chk_dced6c0bdd200e61": 2,
+      "chk_e869f99b1b49ea03": 3
+    },
+    "denotes": {
+      "chk_df29ce18bd77c1b6": 2
+    },
+    "prefix": {
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "position": {
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 1
+    },
+    "index": {
+      "chk_df29ce18bd77c1b6": 4,
+      "chk_0462d8b96cdc0197": 1
+    },
+    "segment": {
+      "chk_df29ce18bd77c1b6": 3,
+      "chk_0462d8b96cdc0197": 1
+    },
+    "segement": {
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "encountered": {
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "ime": {
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "been": {
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_9bed3be34ceb208a": 2
+    },
+    "encoun": {
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "tered": {
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "its": {
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_dced6c0bdd200e61": 2,
+      "chk_30bb9e8a219b5ac8": 2
+    },
+    "current": {
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_c4df90d02157ee7d": 2
+    },
+    "give": {
+      "chk_df29ce18bd77c1b6": 1
+    },
+    "r-l": {
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 1
+    },
+    "print": {
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 1
+    },
+    "between": {
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 1
+    },
+    "gray-similar": {
+      "chk_df29ce18bd77c1b6": 1,
+      "chk_0462d8b96cdc0197": 1
+    },
+    "64": {
+      "chk_0462d8b96cdc0197": 2
+    },
+    "bit": {
+      "chk_0462d8b96cdc0197": 4
+    },
+    "integers": {
+      "chk_0462d8b96cdc0197": 3,
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_dced6c0bdd200e61": 1
+    },
+    "succesive": {
+      "chk_0462d8b96cdc0197": 2
+    },
+    "numbers": {
+      "chk_0462d8b96cdc0197": 3,
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_dced6c0bdd200e61": 4,
+      "chk_30bb9e8a219b5ac8": 2,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "differ": {
+      "chk_0462d8b96cdc0197": 1
+    },
+    "out": {
+      "chk_0462d8b96cdc0197": 1
+    },
+    "their": {
+      "chk_0462d8b96cdc0197": 2,
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "xor": {
+      "chk_0462d8b96cdc0197": 4
+    },
+    "get": {
+      "chk_0462d8b96cdc0197": 2,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_ff0a35d12a187084": 3
+    },
+    "set": {
+      "chk_0462d8b96cdc0197": 3,
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_dced6c0bdd200e61": 1,
+      "chk_e869f99b1b49ea03": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "others": {
+      "chk_0462d8b96cdc0197": 1,
+      "chk_ff0a35d12a187084": 1
+    },
+    "130": {
+      "chk_0462d8b96cdc0197": 5
+    },
+    "65": {
+      "chk_0462d8b96cdc0197": 1
+    },
+    "x1": {
+      "chk_0462d8b96cdc0197": 1,
+      "chk_ff0a35d12a187084": 1,
+      "chk_9bed3be34ceb208a": 3
+    },
+    "x2": {
+      "chk_0462d8b96cdc0197": 1,
+      "chk_ff0a35d12a187084": 1,
+      "chk_9bed3be34ceb208a": 2
+    },
+    "x3": {
+      "chk_0462d8b96cdc0197": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "x4": {
+      "chk_0462d8b96cdc0197": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "x5": {
+      "chk_0462d8b96cdc0197": 1
+    },
+    "x6": {
+      "chk_0462d8b96cdc0197": 1
+    },
+    "x129": {
+      "chk_0462d8b96cdc0197": 1
+    },
+    "x130": {
+      "chk_0462d8b96cdc0197": 1
+    },
+    "but": {
+      "chk_0462d8b96cdc0197": 1,
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_dced6c0bdd200e61": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "exists": {
+      "chk_0462d8b96cdc0197": 1,
+      "chk_dced6c0bdd200e61": 1,
+      "chk_ff0a35d12a187084": 1
+    },
+    "xi": {
+      "chk_0462d8b96cdc0197": 2,
+      "chk_e869f99b1b49ea03": 2,
+      "chk_9bed3be34ceb208a": 4
+    },
+    "xj": {
+      "chk_0462d8b96cdc0197": 2
+    },
+    "these": {
+      "chk_0462d8b96cdc0197": 1,
+      "chk_c4df90d02157ee7d": 1
+    },
+    "thus": {
+      "chk_0462d8b96cdc0197": 1,
+      "chk_c4df90d02157ee7d": 1,
+      "chk_ff0a35d12a187084": 1
+    },
+    "iterate": {
+      "chk_0462d8b96cdc0197": 1,
+      "chk_c4df90d02157ee7d": 1
+    },
+    "do": {
+      "chk_0462d8b96cdc0197": 1,
+      "chk_c4df90d02157ee7d": 1
+    },
+    "binary": {
+      "chk_0462d8b96cdc0197": 1
+    },
+    "search": {
+      "chk_0462d8b96cdc0197": 1
+    },
+    "4th": {
+      "chk_0462d8b96cdc0197": 1
+    },
+    "stdio": {
+      "chk_0462d8b96cdc0197": 1,
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "unsigned": {
+      "chk_0462d8b96cdc0197": 2
+    },
+    "llu": {
+      "chk_0462d8b96cdc0197": 2
+    },
+    "yes": {
+      "chk_0462d8b96cdc0197": 2
+    },
+    "holi": {
+      "chk_c4df90d02157ee7d": 2
+    },
+    "weighted": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "tree": {
+      "chk_c4df90d02157ee7d": 2
+    },
+    "consider": {
+      "chk_c4df90d02157ee7d": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "nodes": {
+      "chk_c4df90d02157ee7d": 7
+    },
+    "rearrange": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "everyone": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "new": {
+      "chk_c4df90d02157ee7d": 1,
+      "chk_9bed3be34ceb208a": 2
+    },
+    "node": {
+      "chk_c4df90d02157ee7d": 13
+    },
+    "contains": {
+      "chk_c4df90d02157ee7d": 1,
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "person": {
+      "chk_c4df90d02157ee7d": 2,
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "under": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "constraint": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "distance": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "travelled": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "maximized": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "cities": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "highways": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "connecting": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "order": {
+      "chk_c4df90d02157ee7d": 1,
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "maximize": {
+      "chk_c4df90d02157ee7d": 2
+    },
+    "cost": {
+      "chk_c4df90d02157ee7d": 2
+    },
+    "edges": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "travel": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "around": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "need": {
+      "chk_c4df90d02157ee7d": 1,
+      "chk_ff0a35d12a187084": 2,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "every": {
+      "chk_c4df90d02157ee7d": 1,
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "edge": {
+      "chk_c4df90d02157ee7d": 6,
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "once": {
+      "chk_c4df90d02157ee7d": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "know": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "many": {
+      "chk_c4df90d02157ee7d": 1,
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "calculate": {
+      "chk_c4df90d02157ee7d": 3,
+      "chk_dced6c0bdd200e61": 3
+    },
+    "apply": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "ei": {
+      "chk_c4df90d02157ee7d": 3
+    },
+    "partition": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "subtrees": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "side": {
+      "chk_c4df90d02157ee7d": 4
+    },
+    "other": {
+      "chk_c4df90d02157ee7d": 1,
+      "chk_ff0a35d12a187084": 2,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "also": {
+      "chk_c4df90d02157ee7d": 1,
+      "chk_ff0a35d12a187084": 1
+    },
+    "min": {
+      "chk_c4df90d02157ee7d": 3,
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "n-n": {
+      "chk_c4df90d02157ee7d": 2
+    },
+    "crossing": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "cross": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "pigeon-hole": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "available": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "allowed": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "statement": {
+      "chk_c4df90d02157ee7d": 1,
+      "chk_9bed3be34ceb208a": 2
+    },
+    "times": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "result": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "ni": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "n-ni": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "wieght": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "string": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "const": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "nn": {
+      "chk_c4df90d02157ee7d": 3
+    },
+    "1e5": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "adj": {
+      "chk_c4df90d02157ee7d": 5,
+      "chk_8f6c0bfc6bf79078": 4
+    },
+    "w": {
+      "chk_c4df90d02157ee7d": 1,
+      "chk_8f6c0bfc6bf79078": 5
+    },
+    "rechable": {
+      "chk_c4df90d02157ee7d": 2
+    },
+    "i-th": {
+      "chk_c4df90d02157ee7d": 2,
+      "chk_9bed3be34ceb208a": 6
+    },
+    "initially": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "100000": {
+      "chk_c4df90d02157ee7d": 2
+    },
+    "specifies": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "whether": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "visited": {
+      "chk_c4df90d02157ee7d": 4
+    },
+    "fs": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "bool": {
+      "chk_c4df90d02157ee7d": 1,
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "vis": {
+      "chk_c4df90d02157ee7d": 5,
+      "chk_8f6c0bfc6bf79078": 4
+    },
+    "dfs": {
+      "chk_c4df90d02157ee7d": 3,
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "void": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "mark": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "adjacent": {
+      "chk_c4df90d02157ee7d": 3
+    },
+    "u": {
+      "chk_c4df90d02157ee7d": 7,
+      "chk_8f6c0bfc6bf79078": 5,
+      "chk_30bb9e8a219b5ac8": 3
+    },
+    "visit": {
+      "chk_c4df90d02157ee7d": 2
+    },
+    "again": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "neen": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "adding": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "calculates": {
+      "chk_c4df90d02157ee7d": 1
+    },
+    "sol": {
+      "chk_c4df90d02157ee7d": 1,
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_ff0a35d12a187084": 6,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "hifted": {
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "ith": {
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "v--u": {
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "weight": {
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "2ll": {
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "ol": {
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "y": {
+      "chk_8f6c0bfc6bf79078": 6,
+      "chk_dced6c0bdd200e61": 3,
+      "chk_30bb9e8a219b5ac8": 3
+    },
+    "memset": {
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "sizeof": {
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "inclusion-exclusion": {
+      "chk_8f6c0bfc6bf79078": 2,
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "group": {
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "objects": {
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "associated": {
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "quantity": {
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "denoted": {
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "cardinality": {
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "disjoint": {
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "simplest": {
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "inclusionexclusion": {
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "sets": {
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "formula": {
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "prime": {
+      "chk_8f6c0bfc6bf79078": 2,
+      "chk_dced6c0bdd200e61": 6,
+      "chk_30bb9e8a219b5ac8": 10,
+      "chk_e869f99b1b49ea03": 3
+    },
+    "looking": {
+      "chk_8f6c0bfc6bf79078": 2,
+      "chk_dced6c0bdd200e61": 1
+    },
+    "1000": {
+      "chk_8f6c0bfc6bf79078": 2,
+      "chk_dced6c0bdd200e61": 5,
+      "chk_30bb9e8a219b5ac8": 8,
+      "chk_e869f99b1b49ea03": 1
+    },
+    "they": {
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "composite": {
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_dced6c0bdd200e61": 1
+    },
+    "ex-": {
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "49": {
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "77": {
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "91": {
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "168": {
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_dced6c0bdd200e61": 1
+    },
+    "primes": {
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "upto": {
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_dced6c0bdd200e61": 3,
+      "chk_30bb9e8a219b5ac8": 3
+    },
+    "positive": {
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "floor": {
+      "chk_8f6c0bfc6bf79078": 6,
+      "chk_dced6c0bdd200e61": 2
+    },
+    "999": {
+      "chk_8f6c0bfc6bf79078": 5,
+      "chk_dced6c0bdd200e61": 3
+    },
+    "449": {
+      "chk_8f6c0bfc6bf79078": 1
+    },
+    "333": {
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_dced6c0bdd200e61": 1
+    },
+    "199": {
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_dced6c0bdd200e61": 1
+    },
+    "166": {
+      "chk_8f6c0bfc6bf79078": 1,
+      "chk_dced6c0bdd200e61": 1
+    },
+    "15": {
+      "chk_dced6c0bdd200e61": 1
+    },
+    "66": {
+      "chk_dced6c0bdd200e61": 2
+    },
+    "30": {
+      "chk_dced6c0bdd200e61": 1
+    },
+    "33": {
+      "chk_dced6c0bdd200e61": 2
+    },
+    "499": {
+      "chk_dced6c0bdd200e61": 1
+    },
+    "733": {
+      "chk_dced6c0bdd200e61": 3
+    },
+    "divisor": {
+      "chk_dced6c0bdd200e61": 2
+    },
+    "includes": {
+      "chk_dced6c0bdd200e61": 1
+    },
+    "266": {
+      "chk_dced6c0bdd200e61": 2
+    },
+    "does": {
+      "chk_dced6c0bdd200e61": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "excluded": {
+      "chk_dced6c0bdd200e61": 1
+    },
+    "165": {
+      "chk_dced6c0bdd200e61": 1
+    },
+    "neither": {
+      "chk_dced6c0bdd200e61": 1
+    },
+    "nor": {
+      "chk_dced6c0bdd200e61": 1
+    },
+    "sereja": {
+      "chk_dced6c0bdd200e61": 1
+    },
+    "lcm": {
+      "chk_dced6c0bdd200e61": 4
+    },
+    "arrays": {
+      "chk_dced6c0bdd200e61": 3
+    },
+    "answers": {
+      "chk_dced6c0bdd200e61": 1
+    },
+    "q": {
+      "chk_dced6c0bdd200e61": 6,
+      "chk_30bb9e8a219b5ac8": 18,
+      "chk_e869f99b1b49ea03": 27
+    },
+    "array": {
+      "chk_dced6c0bdd200e61": 4,
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "multiple": {
+      "chk_dced6c0bdd200e61": 4,
+      "chk_30bb9e8a219b5ac8": 2
+    },
+    "negation": {
+      "chk_dced6c0bdd200e61": 1
+    },
+    "ans": {
+      "chk_dced6c0bdd200e61": 1,
+      "chk_30bb9e8a219b5ac8": 1,
+      "chk_9bed3be34ceb208a": 3
+    },
+    "maximum": {
+      "chk_dced6c0bdd200e61": 2
+    },
+    "distinct": {
+      "chk_dced6c0bdd200e61": 1,
+      "chk_e869f99b1b49ea03": 1,
+      "chk_9bed3be34ceb208a": 5
+    },
+    "factors": {
+      "chk_dced6c0bdd200e61": 2,
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "11": {
+      "chk_dced6c0bdd200e61": 1
+    },
+    "none": {
+      "chk_dced6c0bdd200e61": 1
+    },
+    "element": {
+      "chk_dced6c0bdd200e61": 1
+    },
+    "factor": {
+      "chk_dced6c0bdd200e61": 1
+    },
+    "some": {
+      "chk_dced6c0bdd200e61": 1,
+      "chk_ff0a35d12a187084": 1
+    },
+    "either": {
+      "chk_dced6c0bdd200e61": 1
+    },
+    "applying": {
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "power": {
+      "chk_30bb9e8a219b5ac8": 9
+    },
+    "m-": {
+      "chk_30bb9e8a219b5ac8": 1,
+      "chk_e869f99b1b49ea03": 1
+    },
+    "powmod": {
+      "chk_30bb9e8a219b5ac8": 2,
+      "chk_e869f99b1b49ea03": 15
+    },
+    "algorithm": {
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "1000000007ll": {
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "1010": {
+      "chk_30bb9e8a219b5ac8": 3
+    },
+    "fast": {
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "returns": {
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "sieve": {
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "true": {
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "indicates": {
+      "chk_30bb9e8a219b5ac8": 2
+    },
+    "building": {
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "rime": {
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "increasing": {
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "stores": {
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "00": {
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "j-th": {
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "factorisation": {
+      "chk_30bb9e8a219b5ac8": 1
+    },
+    "18": {
+      "chk_30bb9e8a219b5ac8": 3,
+      "chk_e869f99b1b49ea03": 3
+    },
+    "num": {
+      "chk_30bb9e8a219b5ac8": 3,
+      "chk_e869f99b1b49ea03": 3
+    },
+    "en": {
+      "chk_e869f99b1b49ea03": 1
+    },
+    "dl": {
+      "chk_e869f99b1b49ea03": 1
+    },
+    "owmod": {
+      "chk_e869f99b1b49ea03": 1
+    },
+    "powm": {
+      "chk_e869f99b1b49ea03": 1
+    },
+    "m-m": {
+      "chk_e869f99b1b49ea03": 4
+    },
+    "p-m": {
+      "chk_e869f99b1b49ea03": 3
+    },
+    "q-m": {
+      "chk_e869f99b1b49ea03": 3
+    },
+    "s-m": {
+      "chk_e869f99b1b49ea03": 1
+    },
+    "r-m": {
+      "chk_e869f99b1b49ea03": 2
+    },
+    "mathematical": {
+      "chk_e869f99b1b49ea03": 1,
+      "chk_ff0a35d12a187084": 1
+    },
+    "expectation": {
+      "chk_e869f99b1b49ea03": 1,
+      "chk_ff0a35d12a187084": 3
+    },
+    "mathematically": {
+      "chk_e869f99b1b49ea03": 1
+    },
+    "discrete": {
+      "chk_e869f99b1b49ea03": 2
+    },
+    "variable": {
+      "chk_e869f99b1b49ea03": 3,
+      "chk_ff0a35d12a187084": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "expected": {
+      "chk_e869f99b1b49ea03": 3,
+      "chk_ff0a35d12a187084": 10,
+      "chk_9bed3be34ceb208a": 4
+    },
+    "xip": {
+      "chk_e869f99b1b49ea03": 1
+    },
+    "summation": {
+      "chk_e869f99b1b49ea03": 1
+    },
+    "runs": {
+      "chk_e869f99b1b49ea03": 1
+    },
+    "over": {
+      "chk_e869f99b1b49ea03": 1
+    },
+    "dice-throw": {
+      "chk_e869f99b1b49ea03": 1,
+      "chk_ff0a35d12a187084": 1
+    },
+    "experiment": {
+      "chk_e869f99b1b49ea03": 2,
+      "chk_ff0a35d12a187084": 1
+    },
+    "outcomes": {
+      "chk_e869f99b1b49ea03": 1,
+      "chk_ff0a35d12a187084": 1
+    },
+    "outcome": {
+      "chk_e869f99b1b49ea03": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "21": {
+      "chk_e869f99b1b49ea03": 1
+    },
+    "continuous": {
+      "chk_e869f99b1b49ea03": 1
+    },
+    "density": {
+      "chk_e869f99b1b49ea03": 1
+    },
+    "xp": {
+      "chk_e869f99b1b49ea03": 1
+    },
+    "dx": {
+      "chk_e869f99b1b49ea03": 1
+    },
+    "sort": {
+      "chk_ff0a35d12a187084": 1
+    },
+    "your": {
+      "chk_ff0a35d12a187084": 1
+    },
+    "random": {
+      "chk_ff0a35d12a187084": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "most": {
+      "chk_ff0a35d12a187084": 2
+    },
+    "probable": {
+      "chk_ff0a35d12a187084": 3
+    },
+    "rather": {
+      "chk_ff0a35d12a187084": 2
+    },
+    "even": {
+      "chk_ff0a35d12a187084": 1
+    },
+    "viz": {
+      "chk_ff0a35d12a187084": 1
+    },
+    "max": {
+      "chk_ff0a35d12a187084": 1
+    },
+    "rule": {
+      "chk_ff0a35d12a187084": 1
+    },
+    "linearity": {
+      "chk_ff0a35d12a187084": 1
+    },
+    "says": {
+      "chk_ff0a35d12a187084": 1
+    },
+    "ax1": {
+      "chk_ff0a35d12a187084": 1
+    },
+    "bx2": {
+      "chk_ff0a35d12a187084": 1
+    },
+    "ae": {
+      "chk_ff0a35d12a187084": 1
+    },
+    "coin": {
+      "chk_ff0a35d12a187084": 3
+    },
+    "flips": {
+      "chk_ff0a35d12a187084": 3
+    },
+    "getting": {
+      "chk_ff0a35d12a187084": 4,
+      "chk_9bed3be34ceb208a": 3
+    },
+    "consecutive": {
+      "chk_ff0a35d12a187084": 2
+    },
+    "heads": {
+      "chk_ff0a35d12a187084": 2
+    },
+    "candidates": {
+      "chk_ff0a35d12a187084": 3,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "appearing": {
+      "chk_ff0a35d12a187084": 2
+    },
+    "interview": {
+      "chk_ff0a35d12a187084": 3,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "after": {
+      "chk_ff0a35d12a187084": 1,
+      "chk_9bed3be34ceb208a": 4
+    },
+    "candidate": {
+      "chk_ff0a35d12a187084": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "selected": {
+      "chk_ff0a35d12a187084": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "16": {
+      "chk_ff0a35d12a187084": 1
+    },
+    "make": {
+      "chk_ff0a35d12a187084": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "sure": {
+      "chk_ff0a35d12a187084": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "select": {
+      "chk_ff0a35d12a187084": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "somebody": {
+      "chk_ff0a35d12a187084": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "queen": {
+      "chk_ff0a35d12a187084": 1
+    },
+    "honey": {
+      "chk_ff0a35d12a187084": 1
+    },
+    "bee": {
+      "chk_ff0a35d12a187084": 1
+    },
+    "nest": {
+      "chk_ff0a35d12a187084": 1
+    },
+    "produces": {
+      "chk_ff0a35d12a187084": 2
+    },
+    "offsprings": {
+      "chk_ff0a35d12a187084": 2
+    },
+    "one-after-other": {
+      "chk_ff0a35d12a187084": 1
+    },
+    "till": {
+      "chk_ff0a35d12a187084": 1
+    },
+    "she": {
+      "chk_ff0a35d12a187084": 1
+    },
+    "male": {
+      "chk_ff0a35d12a187084": 3
+    },
+    "offspring": {
+      "chk_ff0a35d12a187084": 3
+    },
+    "produing": {
+      "chk_ff0a35d12a187084": 1
+    },
+    "produced": {
+      "chk_ff0a35d12a187084": 1
+    },
+    "produce": {
+      "chk_ff0a35d12a187084": 1
+    },
+    "observe": {
+      "chk_ff0a35d12a187084": 1
+    },
+    "events": {
+      "chk_ff0a35d12a187084": 3
+    },
+    "event": {
+      "chk_ff0a35d12a187084": 6
+    },
+    "desirable": {
+      "chk_ff0a35d12a187084": 6
+    },
+    "undesirable": {
+      "chk_ff0a35d12a187084": 2
+    },
+    "trials": {
+      "chk_ff0a35d12a187084": 2,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "done": {
+      "chk_ff0a35d12a187084": 2
+    },
+    "generalizing": {
+      "chk_ff0a35d12a187084": 1
+    },
+    "dice": {
+      "chk_ff0a35d12a187084": 1,
+      "chk_9bed3be34ceb208a": 2
+    },
+    "throws": {
+      "chk_ff0a35d12a187084": 1,
+      "chk_9bed3be34ceb208a": 1
+    },
+    "necessary": {
+      "chk_ff0a35d12a187084": 1
+    },
+    "favorite": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "sided": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "rolled": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "submit": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "favdice": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "id": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "18369020": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "coupon": {
+      "chk_9bed3be34ceb208a": 17
+    },
+    "collector": {
+      "chk_9bed3be34ceb208a": 9
+    },
+    "certain": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "brand": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "cereal": {
+      "chk_9bed3be34ceb208a": 5
+    },
+    "distributes": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "box": {
+      "chk_9bed3be34ceb208a": 3
+    },
+    "chosen": {
+      "chk_9bed3be34ceb208a": 2
+    },
+    "randomly": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "coupons": {
+      "chk_9bed3be34ceb208a": 11
+    },
+    "wishes": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "collect": {
+      "chk_9bed3be34ceb208a": 4
+    },
+    "boxes": {
+      "chk_9bed3be34ceb208a": 5
+    },
+    "buy": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "collects": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "1th": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "collected": {
+      "chk_9bed3be34ceb208a": 5
+    },
+    "mean": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "assign": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "1distinct": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "clearly": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "starts": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "off": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "1-th": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "could": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "trial": {
+      "chk_9bed3be34ceb208a": 3
+    },
+    "buying": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "another": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "success": {
+      "chk_9bed3be34ceb208a": 3
+    },
+    "uncollected": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "failure": {
+      "chk_9bed3be34ceb208a": 2
+    },
+    "view": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "see": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "n-": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "bernaulli": {
+      "chk_9bed3be34ceb208a": 2
+    },
+    "sucess": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "1-p": {
+      "chk_9bed3be34ceb208a": 1
+    },
+    "xn": {
+      "chk_9bed3be34ceb208a": 2
+    },
+    "9lf": {
+      "chk_9bed3be34ceb208a": 1
+    }
+  }
+}

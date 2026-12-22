@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "status": "ingested",
+  "document_id": "doc_c2f30e7e4b10fa45",
+  "document_version": "v_2402ba668980",
+  "source_file": "/Users/yashtyagi/Desktop/Advance-RAG/ui/data/raw/CplusplusConcurrencyInAction_PracticalMultithreading.pdf",
+  "page_count": 530,
+  "chapter_count": 24,
+  "chunk_count": 536,
+  "pages_file": "data/processed/pages/doc_c2f30e7e4b10fa45_v_2402ba668980.jsonl",
+  "chapters_file": "data/processed/chapters/doc_c2f30e7e4b10fa45_v_2402ba668980.jsonl",
+  "chunks_file": "data/processed/chunks/doc_c2f30e7e4b10fa45_v_2402ba668980.jsonl"
+}
